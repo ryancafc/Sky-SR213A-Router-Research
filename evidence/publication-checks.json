@@ -21,8 +21,8 @@
   "manifest_excluding_this_report": [
     {
       "path": "ACTIVITY_LOG.md",
-      "sha256": "5e4a54f29fc8eead9d3efcb97e0e6a53cd9e385970f48fde1de6f95278206e4e",
-      "size_bytes": 5044
+      "sha256": "3dad856c18b4038a4caa3a9a1b6427e06d0008ea53080a01400d41bfaf2e3f3f",
+      "size_bytes": 5329
     },
     {
       "path": "CHANGELOG.md",
@@ -36,8 +36,8 @@
     },
     {
       "path": "RESEARCH_CHECKLIST.md",
-      "sha256": "96063582f0d6362610578a0364edf57540c3b47704e57895d1b7f390ec5635df",
-      "size_bytes": 3435
+      "sha256": "637cdb99cba3a19d72ebd0d8bfdf7882fd94f487dc22f7972434129f6ee2b6b7",
+      "size_bytes": 3561
     },
     {
       "path": "ROADMAP.md",

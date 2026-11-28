@@ -16,7 +16,7 @@ Updated 2026-11-28. Checked items represent completed research, not working rout
 - [x] Verify existing tools and provide exact manual commands for blocked host/container work. S31–S35; high limited checks.
 - [x] Prepare hardware/platform/DHD/WAN reports, comparison, evidence inventory, matrix, activity log, roadmap and changelog.
 - [x] Complete publication/link/source-ID/privacy checks and bounded static-source checks.
-- [ ] Verify the accepted GitHub PR diff and report its URL.
+- [x] Open [draft PR #1](https://github.com/ryancafc/Sky-SR213A-Router-Research/pull/1), inspect its diff/file list and verify all 27 remote Git blob hashes against reviewed local files.
 
 ## Unresolved evidence gates
 

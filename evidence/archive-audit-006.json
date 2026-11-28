@@ -1,0 +1,374 @@
+{
+  "date": "2026-11-28",
+  "result": "Compiled upstream fixtures and build-support objects/tools found; no compiled Sky SR213/SR213A firmware image established within inspected coverage.",
+  "target_release": "SR213_8.6p4s1_PROD_sey",
+  "input_provenance": "Pre-existing local files; unchanged hashes match Investigation 003. Original download provenance and exact production correspondence not established by this scan.",
+  "roots": [
+    {
+      "archive": "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+      "size": 375603432,
+      "sha256_before": "25ef3533c98787ee1b49c21f6568653d191139b13cc76b50d8bb7de9f98be077",
+      "sha256_after": "25ef3533c98787ee1b49c21f6568653d191139b13cc76b50d8bb7de9f98be077",
+      "preserved": true
+    },
+    {
+      "archive": "SR213_8.7p5s2_DEV_sey_source_archiver.tar.bz2",
+      "size": 375036361,
+      "sha256_before": "31f3fb791b4fd7203addbbd3e39686f0217ad51c8f489bf5d8a370e105090cbb",
+      "sha256_after": "31f3fb791b4fd7203addbbd3e39686f0217ad51c8f489bf5d8a370e105090cbb",
+      "preserved": true
+    },
+    {
+      "archive": "SR213_99.99p99s39_DEV_sey_source_archiver.tar.bz2",
+      "size": 250162311,
+      "sha256_before": "c2306ada66f2f3f3c09ecc0f5b36c51ffaa8dfadf1aaf18d97fa908a110194a4",
+      "sha256_after": "c2306ada66f2f3f3c09ecc0f5b36c51ffaa8dfadf1aaf18d97fa908a110194a4",
+      "preserved": true
+    }
+  ],
+  "limits": {
+    "member_bytes": 268435456,
+    "total_unique_expanded_bytes": 12884901888,
+    "max_depth": 6,
+    "max_members": 2000000
+  },
+  "scan_counts": {
+    "tar_members_seen": 376670,
+    "nonregular_members_skipped": 27711,
+    "regular_members_inspected": 950064,
+    "filename_leads": 961,
+    "duplicate_containers_reused": 938,
+    "magic_ELF": 465,
+    "magic_ar": 10,
+    "magic_DOS-PE-candidate": 8,
+    "magic_UBI": 1,
+    "magic_UBIFS": 1
+  },
+  "unique_container_count": 1785,
+  "expanded_bytes_including_containers": 5812310087,
+  "magic_hit_occurrences": 485,
+  "unique_magic_candidates": 426,
+  "unique_magic_counts": {
+    "ELF": 408,
+    "ar": 10,
+    "DOS-PE-candidate": 6,
+    "UBI": 1,
+    "UBIFS": 1
+  },
+  "unique_candidate_classifications": {
+    "upstream test fixture": 418,
+    "upstream prebuilt i386 assembly object": 6,
+    "upstream Windows parser-generator tool": 1,
+    "upstream test fixture (ELF prefix does not make valid ELF)": 1
+  },
+  "filename_indicator_counts": {
+    "boardparms": 0,
+    "target_board_dts_filename": 0,
+    "kernel_dot_config": 0,
+    "broadcom_dts_filename": 141
+  },
+  "filename_indicator_scope": "Inspected recursive member names only; deduplicated source-container aliases reused; source references and generic filenames are not exact board evidence.",
+  "coverage_notes_count": 111,
+  "coverage_notes_by_reason": {
+    "container parse error": 90,
+    "encrypted zip member": 2,
+    "recognized/name-candidate container not parsed as tar": 10,
+    "zip member size limit": 5,
+    "member size limit": 4
+  },
+  "coverage_limit_details": [
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/perl-5.34.1-r0/perl-5.34.1.tar.gz",
+        "perl-5.34.1/cpan/IO-Compress/t/files/encrypt-aes.zip",
+        "zipinfo.pl"
+      ],
+      "reason": "encrypted zip member"
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/perl-5.34.1-r0/perl-5.34.1.tar.gz",
+        "perl-5.34.1/cpan/IO-Compress/t/files/encrypt-standard.zip",
+        "filename.txt"
+      ],
+      "reason": "encrypted zip member"
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/bzip2-1.0.8-r0/bzip2-1.0.8-r0-bzip2-tests.tar.xz",
+        "tmpf2tnyboa/git/commons-compress/zip64support.tar.bz2",
+        "5GB_of_Zeros.zip",
+        "5GB_of_Zeros"
+      ],
+      "reason": "zip member size limit",
+      "size": 5000000000
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/bzip2-1.0.8-r0/bzip2-1.0.8-r0-bzip2-tests.tar.xz",
+        "tmpf2tnyboa/git/commons-compress/zip64support.tar.bz2",
+        "5GB_of_Zeros_7ZIP.zip",
+        "5GB_of_Zeros"
+      ],
+      "reason": "zip member size limit",
+      "size": 5000000000
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/bzip2-1.0.8-r0/bzip2-1.0.8-r0-bzip2-tests.tar.xz",
+        "tmpf2tnyboa/git/commons-compress/zip64support.tar.bz2",
+        "5GB_of_Zeros_PKZip.zip",
+        "zip6/5GB_of_Zeros"
+      ],
+      "reason": "zip member size limit",
+      "size": 5000000000
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/bzip2-1.0.8-r0/bzip2-1.0.8-r0-bzip2-tests.tar.xz",
+        "tmpf2tnyboa/git/commons-compress/zip64support.tar.bz2",
+        "5GB_of_Zeros_WinZip.zip",
+        "5GB_of_Zeros"
+      ],
+      "reason": "zip member size limit",
+      "size": 5000000000
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/bzip2-1.0.8-r0/bzip2-1.0.8-r0-bzip2-tests.tar.xz",
+        "tmpf2tnyboa/git/commons-compress/zip64support.tar.bz2",
+        "5GB_of_Zeros_jar.zip",
+        "5GB_of_Zeros"
+      ],
+      "reason": "zip member size limit",
+      "size": 5000000000
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/allarch/gcc-source-11.3.0-11.3.0-r0/gcc-11.3.0.tar.xz",
+        "gcc-11.3.0/libgo/go/archive/tar/testdata/gnu-incremental.tar",
+        "test2/sparse"
+      ],
+      "reason": "member size limit",
+      "size": 536870912
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/allarch/gcc-source-11.3.0-11.3.0-r0/gcc-11.3.0.tar.xz",
+        "gcc-11.3.0/libgo/go/archive/tar/testdata/gnu-sparse-big.tar",
+        "gnu-sparse"
+      ],
+      "reason": "member size limit",
+      "size": 60000000000
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/allarch/gcc-source-11.3.0-11.3.0-r0/gcc-11.3.0.tar.xz",
+        "gcc-11.3.0/libgo/go/archive/tar/testdata/writer-big-long.tar",
+        "longname/longname/longname/longname/longname/longname/longname/longname/longname/longname/longname/longname/longname/longname/longname/16gig.txt"
+      ],
+      "reason": "member size limit",
+      "size": 17179869184
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/allarch/gcc-source-11.3.0-11.3.0-r0/gcc-11.3.0.tar.xz",
+        "gcc-11.3.0/libgo/go/archive/tar/testdata/writer-big.tar",
+        "tmp/16gig.txt"
+      ],
+      "reason": "member size limit",
+      "size": 17179869184
+    }
+  ],
+  "parser_limit_scope": "90 container parse errors and 10 unparsed name/header candidates include malformed upstream parser fixtures; encrypted members and oversized sparse/zero test members not inspected. No root scan stopped, depth limit or global byte/member budget reached in corrected scan. No absence proof for unsupported formats, encrypted payloads, skipped members or arbitrary signatures at interior offsets.",
+  "representatives": [
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/elfutils-0.186-r0/elfutils-0.186.tar.bz2",
+        "elfutils-0.186/tests/testfileaarch64.bz2",
+        "<decompressed>"
+      ],
+      "sha256": "9ca941829b9b1d7a6ca79796d979bacf5f440e562bef838e564a77063247420b",
+      "size": 10032,
+      "magic": "ELF",
+      "classification": "upstream test fixture",
+      "readelf_returncode": 0,
+      "header_fields": [
+        "Class:                             ELF64",
+        "Data:                              2's complement, little endian",
+        "Type:                              EXEC (Executable file)",
+        "Machine:                           AArch64"
+      ],
+      "tools": [
+        {
+          "tool": "readelf",
+          "returncode": 0,
+          "log_sha256": "dd2d352cc08d35aefdf26d68aa4998fd34a356b0d8348691e118707fd653caf5"
+        },
+        {
+          "tool": "objdump",
+          "returncode": 0,
+          "log_sha256": "356e4bebf8a14787ed795b71d9158f2c37f71904edfc6578f9b2cf3c6f983f41"
+        },
+        {
+          "tool": "strings",
+          "returncode": 0,
+          "log_sha256": "efbfecdf68828fba067b1661cc6b69e0c0be5addeffddd1137896c718f3517f8"
+        }
+      ],
+      "tool_observation": "Readelf ELF64 AArch64 EXEC; host objdump recognizes elf64-little but reports architecture UNKNOWN."
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/elfutils-0.186-r0/elfutils-0.186.tar.bz2",
+        "elfutils-0.186/tests/hello_aarch64.ko.bz2",
+        "<decompressed>"
+      ],
+      "sha256": "e8cf44e89b972016a9c4064f492a0d6a4a682eb36c6eefdda66da96549d0c061",
+      "size": 43480,
+      "magic": "ELF",
+      "classification": "upstream test fixture",
+      "readelf_returncode": 0,
+      "header_fields": [
+        "Class:                             ELF64",
+        "Data:                              2's complement, little endian",
+        "Type:                              REL (Relocatable file)",
+        "Machine:                           AArch64"
+      ],
+      "tools": [
+        {
+          "tool": "readelf",
+          "returncode": 0,
+          "log_sha256": "4a8e2e69a52f069ec8d41e6c2ae0d9720bfdd4528cc3b5f9ecd482044199428a"
+        },
+        {
+          "tool": "objdump",
+          "returncode": 0,
+          "log_sha256": "77fff1aca8cffc6cdd702f5ea5a1e3c2955a28df47851e8f1436ee478d0dfd0f"
+        },
+        {
+          "tool": "strings",
+          "returncode": 0,
+          "log_sha256": "2aab147a59a0cf52d811556a8ac206006964cc19da748cf552b192f72ef2e7ca"
+        }
+      ],
+      "tool_observation": "Readelf ELF64 AArch64 REL; strings module vermagic 3.12.0-0.rc6.git1.2.x1.fc19.aarch64. Host objdump recognizes elf64-little but reports architecture UNKNOWN."
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/util-linux-2.37.4-r0/util-linux-2.37.4.tar.xz",
+        "util-linux-2.37.4/tests/ts/blkid/images-fs/ubi.img.xz",
+        "<decompressed>"
+      ],
+      "sha256": "a1a97a4116439e901b429cf3e016db1a3df10e80e0b0104ead74453f4e36c33a",
+      "size": 1482752,
+      "magic": "UBI",
+      "classification": "upstream test fixture",
+      "tools": [
+        {
+          "tool": "ubireader_display_info",
+          "returncode": 1,
+          "log_sha256": "c52adc187ca3d5731206d4bbba548ee6f6daa71ff6d657ce33ed079a875d68b2"
+        },
+        {
+          "tool": "binwalk",
+          "returncode": 0,
+          "log_sha256": "48d3639316192b0c2fa2fb60901392491c8a893ad22dbc8454b30ed95459156e"
+        }
+      ],
+      "tool_observation": "file identifies UBI version 1; manual big-endian header fields VID offset 2048, data offset 4096. Binwalk returned success without a UBI signature result. UBI Reader host entrypoint failed to import ubireader."
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/util-linux-2.37.4-r0/util-linux-2.37.4.tar.xz",
+        "util-linux-2.37.4/tests/ts/blkid/images-fs/ubifs.img.xz",
+        "<decompressed>"
+      ],
+      "sha256": "77d524be5a00f29314122ae698cb6d9fda96275aa831c005f82a2be7275ed2a0",
+      "size": 1703936,
+      "magic": "UBIFS",
+      "classification": "upstream test fixture",
+      "tools": [
+        {
+          "tool": "ubireader_display_info",
+          "returncode": 1,
+          "log_sha256": "c52adc187ca3d5731206d4bbba548ee6f6daa71ff6d657ce33ed079a875d68b2"
+        },
+        {
+          "tool": "binwalk",
+          "returncode": 0,
+          "log_sha256": "9d79c952a4a53e6ea2091d452cafd62ae92368143c72948cc89de0ab55cec06b"
+        }
+      ],
+      "tool_observation": "Binwalk identifies UBIFS image at offset zero, size 1703936; file identifies UBIfs. UBI Reader host entrypoint failed to import ubireader."
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/dibbler-1.0.1+1.0.2RC1+gita7c6cf58a88a510cb00841351e75030ce78d36bf-r0/dibbler-1.0.1+1.0.2RC1+gita7c6cf58a88a510cb00841351e75030ce78d36bf-r0.tar.xz",
+        "tmp0_c92ecl/git/Port-win32/bison++.exe"
+      ],
+      "sha256": "748fff33c6f8914b2be64833eac64371d2d60c0ff24f1cb75221bdce0b4cc767",
+      "size": 110592,
+      "magic": "DOS-PE-candidate",
+      "classification": "upstream Windows parser-generator tool",
+      "tools": [
+        {
+          "tool": "objdump",
+          "returncode": 0,
+          "log_sha256": "6c5db732f6be892cdfddb6deab8e85d05e6f71eb44c3e2016432dc0a4a8b160e"
+        }
+      ]
+    },
+    {
+      "chain": [
+        "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+        "sources/aarch64-rdk-linux/logrotate-3.20.1-r0/logrotate-3.20.1.tar.xz",
+        "logrotate-3.20.1/test/test-config.102.in"
+      ],
+      "sha256": "48d760a85196841217d4b2e9130771d90a93a7bc9ad909c1cd02581584e016b6",
+      "size": 91,
+      "magic": "ELF",
+      "classification": "upstream test fixture (ELF prefix does not make valid ELF)",
+      "readelf_returncode": 0,
+      "header_fields": [
+        "Class:                             <unknown: a>",
+        "Data:                              <unknown: a>",
+        "Type:                              <unknown>: 6c2e",
+        "Machine:                           <unknown>: 0x676f"
+      ]
+    }
+  ],
+  "tools": {
+    "Binwalk": "Run on representative UBI/UBIFS test fixtures; UBIFS identified, UBI no signature output.",
+    "Readelf": "Run on representative AArch64 fixtures; archive ELF headers also inspected, not target executable evidence.",
+    "Objdump": "Run on representative ELF and PE fixture headers; host cannot identify/disassemble AArch64 instructions.",
+    "Strings": "Run on representative AArch64 fixture bytes; FC19 3.12 module vermagic identifies fixture context.",
+    "Ghidra": "Not run: no target binary acquired; decompiling unrelated upstream fixtures would not resolve target firmware.",
+    "DTC": "Not run: no target DTB found within inspected header/filename scope.",
+    "SquashFS_Tools": "Not run: no candidate SquashFS image identified by start magic; no target filesystem acquired.",
+    "UBI_Reader": "Host command attempted; failed ModuleNotFoundError ubireader. Does not indicate image corruption; no successful UBI Reader filesystem decode."
+  },
+  "source_integrity": "Before/after hashes match for all three original inputs. Original archives and existing OS versions not modified.",
+  "local_reproducibility": {
+    "script_sha256": "3f2c128ca0f972cb45ae7ddd82f13c26b877d84bb0875a5f7a8b8321d798d4db",
+    "full_summary_sha256": "21b798eb7dde654dffaa25d8a0c2b36e97e2d8f41162312af33bc712a6a00c41",
+    "full_inventory_sha256": "46b5c82f1590cdc491742a8b4a58614e8db386d871b86501b1de11497f868809"
+  },
+  "publication_scope": "Sanitized metadata only. Do not publish raw candidates, inventory, tool logs or source archives. Counts reflect bounded recursive content audit, not deployable firmware count."
+}

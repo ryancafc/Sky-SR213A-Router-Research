@@ -197,6 +197,77 @@
       "scope": "dependency and publication boundary",
       "confidence": "high that evidence is missing",
       "verification": "no blanket license or access assumed"
+    },
+    {
+      "id": "I006-01",
+      "claim": "Official SR213 certification records 4 Tx/4 Rx per band, Linux 4.19.235 and wireless component firmware 1725.27701.",
+      "sources": [
+        "S47"
+      ],
+      "scope": "Certified SR213 2023 reference configuration; no SR213A chip or installed-release identification",
+      "confidence": "high for certificate",
+      "verification": "Investigation 006 reports and sanitized evidence metadata"
+    },
+    {
+      "id": "I006-02",
+      "claim": "No legitimate compiled SR213/SR213A installation image was established.",
+      "sources": [
+        "S43",
+        "S44",
+        "S45"
+      ],
+      "scope": "Bounded public search and recursive archive audit, including documented exclusions",
+      "confidence": "high for research status; no global absence proof",
+      "verification": "Investigation 006 reports and sanitized evidence metadata"
+    },
+    {
+      "id": "I006-03",
+      "claim": "Public RDK updater contains explicit SR213 branches and delegates download to product HAL APIs.",
+      "sources": [
+        "S46"
+      ],
+      "scope": "Static public source; installed release/helper/HAL policy unknown",
+      "confidence": "high source observation",
+      "verification": "Investigation 006 reports and sanitized evidence metadata"
+    },
+    {
+      "id": "I006-04",
+      "claim": "The nested archive scan found 426 unique signature candidates attributable to upstream fixtures/build support.",
+      "sources": [
+        "S43"
+      ],
+      "scope": "950064 member occurrences, 1785 unique nested containers, 111 explicit parser/skipping limitations",
+      "confidence": "high within inspected coverage",
+      "verification": "Investigation 006 reports and sanitized evidence metadata"
+    },
+    {
+      "id": "I006-05",
+      "claim": "SR213A official declarations identify Element certificates but supply no recovered PCB markings.",
+      "sources": [
+        "S48"
+      ],
+      "scope": "Inspected product declarations; full technical report/photo annex not obtained",
+      "confidence": "high declaration scope",
+      "verification": "Investigation 006 reports and sanitized evidence metadata"
+    },
+    {
+      "id": "I006-06",
+      "claim": "Exact target radio silicon, release-matched board BSP and firmware recovery remain unresolved.",
+      "sources": [
+        "S01",
+        "S15",
+        "S18",
+        "S38",
+        "S43",
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51"
+      ],
+      "scope": "Reference-platform and candidate evidence do not establish target capabilities",
+      "confidence": "unknown target implementation",
+      "verification": "Investigation 006 reports and sanitized evidence metadata"
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "max_hub_version_view_present": true,
+  "listed_max_hub_version": "8.6p4s1",
+  "popup_url": "https://static.skyassets.com/contentstack/assets/blt7f2b03fd02c7fe60/bltb9efc9f44883d553/646caedabbf461fec92f3c31/download",
+  "source": "https://www.sky.com/help/articles/automatic-software-updates-for-sky-routers",
+  "body_sha256": "7b9510a051c7f3d2547115e55f685a7b0826d52a66da81c7f6f65990431666f0",
+  "extraction": "JSON.parse equivalent on public HTML window.__APOLLO_STATE__; JavaScript not evaluated",
+  "scope": "Published label only; no installed-version observation, image manifest or firmware download"
+}

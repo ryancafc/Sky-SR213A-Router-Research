@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-28",
+  "baseline": "Investigation-003 recorded hashes",
+  "status": "passed",
+  "files_checked": 107,
+  "scope": "104 non-build OS files plus three source archives; other OS build trees and prior archives not exhaustively hashed. All investigation writes confined to new Investigation-006 and sanitized publication documents."
+}

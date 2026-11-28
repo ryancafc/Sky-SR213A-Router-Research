@@ -382,5 +382,95 @@ All findings distinguish reference-platform source from this particular SR213A. 
 
 ## Reproducibility and limits
 
-The source-code revisions are public reference snapshots, not the installed Sky release manifest. Investigation 003 results were reused instead of rescanning all GPL archives. Negative search results are scoped, not global absence claims. Git identifiers and publication-file hashes establish identity, not publisher rights or hardware compatibility. Full vendor/firmware/source archives and raw dashboard captures remain outside this repository.
+The source-code revisions are public reference snapshots, not the installed Sky release manifest. Investigation 004 reused the Investigation 003 results; Investigation 006 adds a separately bounded recursive archive audit (S43). Negative search results are scoped, not global absence claims. Git identifiers and publication-file hashes establish identity, not publisher rights or hardware compatibility. Full vendor/firmware/source archives and raw dashboard captures remain outside this repository.
 
+
+## S42
+
+**Investigation 005 operational results supplied for Investigation 006**
+
+- Revision: 2026-11-28
+- Locator: [sanitized carry-forward](../docs/investigations/005.md)
+- Confidence: high as supplied verified results; no tests repeated
+- Scope: Operational Ubuntu 24.04 environment and specified network outcomes/capture counts; no additional hardware identifiers
+
+## S43
+
+**Investigation 006 recursive local source-archive audit**
+
+- Revision: Retrieved/recorded 2026-11-28
+- Locator: evidence/archive-audit-006.json
+- Confidence: high for inspected bytes and validated fixture formats; bounded coverage
+- Scope: Three nonmatching DEV source archives; compiled fixtures do not identify the production router
+
+## S44
+
+**Sky automatic maintenance documentation and linked Max Hub illustration** — [source](https://www.sky.com/help/articles/automatic-software-updates-for-sky-routers)
+
+- Revision: Retrieved/recorded 2026-11-28
+- Locator: Embedded public article data, Max Hub version and popup asset
+- Confidence: high publisher text and downloaded asset bytes
+- Scope: Automatic updates and version 8.6p4s1; linked JPEG is not firmware
+
+## S45
+
+**Official Sky source-software indexes and download listings** — [source](https://www.sky.com/opensourcesoftware)
+
+- Revision: Retrieved/recorded 2026-11-28
+- Locator: SkyHub, SkyBroadbandHub, SkyQHub, Router and SkyConnectivity listings
+- Confidence: high for inspected listings; bounded negative search
+- Scope: Source-obtainment documentation and older model kits; no legitimate SR213/SR213A compiled image established
+
+## S46
+
+**RDK XConf client SR213 update integration** — [source](https://github.com/rdkcentral/xconf-client/blob/8772b057dbe544b8f19ce9e2d7ffe939fea110a8/scripts/xb6_firmwareDwnld.sh)
+
+- Revision: 8772b057dbe544b8f19ce9e2d7ffe939fea110a8
+- Locator: Script lines 65-73, 122-168, 416-434, 638-717, 1600-1608, 1685-1688; source/cm_http_dl.c and source/Makefile.am
+- Confidence: high static source observation; installed release correspondence unknown
+- Scope: SR213 mTLS helper, XConf metadata and vendor HAL handoff; no service queried or updater executed
+
+## S47
+
+**Official Wi-Fi Alliance SR213 certificate WFA121352** — [source](https://api.cert.wi-fi.org/api/certificate/download/public?variantId=116497)
+
+- Revision: Certification 2023-03-30; retrieved 2026-11-28
+- Locator: Pages 1-2; variant 116497
+- Confidence: high for certified SR213 configuration; SR213A applicability unknown
+- Scope: 4 Tx/4 Rx each band, 5 GHz 160 MHz, Linux 4.19.235, component firmware 1725.27701; no silicon identifiers
+
+## S48
+
+**Official Sky UK and EU/NI SR213/SR213A declarations** — [source](https://www.sky.com/help/articles/declaration-of-conformity-max-hub-uk)
+
+- Revision: Retrieved/recorded 2026-11-28
+- Locator: Model-specific PDFs linked from the official indexes; exact PDF URLs/hashes in artifact-provenance-006.json
+- Confidence: high manufacturer declarations; underlying technical-file contents unknown
+- Scope: SR213A model variants, dated declarations and Element certificates; no PCB photo or chip ID recovered
+
+## S49
+
+**Broadcom BCM6710 and BCM6715 manufacturer descriptions** — [source](https://www.broadcom.com/products/wireless/wireless-lan-infrastructure/bcm6710)
+
+- Revision: Retrieved/recorded 2026-11-28
+- Locator: Stream counts and 160 MHz features
+- Confidence: high catalog descriptions; no target assignment
+- Scope: Candidate consistency checks only; three-stream BCM6710 alone cannot supply certified SR213 4x4 on a band
+
+## S50
+
+**Broadcom-authored upstream BCM63158 U-Boot support** — [source](https://github.com/u-boot/u-boot/commit/61546e7cda036a57e8af9524203d42746ab87cef)
+
+- Revision: 61546e7cda036a57e8af9524203d42746ab87cef; authored 2022-08-22
+- Locator: Commit description and reference platform support
+- Confidence: high reference support; Sky bootloader identity unknown
+- Scope: CPU/memory/PL011 and reference console/loading description; no Sky recovery procedure
+
+## S51
+
+**Investigation 006 bounded board/BSP searches and reference provenance**
+
+- Revision: Retrieved/recorded 2026-11-28
+- Locator: evidence/bsp-searches-006.json and artifact-provenance-006.json
+- Confidence: high returned scope; negative results are not global absence
+- Scope: SR213/SR213A, boardparms, DTS/DTSI and XBOOT; middleware hits do not provide release-matched board support

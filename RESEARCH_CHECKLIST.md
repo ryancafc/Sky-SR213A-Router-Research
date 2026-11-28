@@ -30,9 +30,20 @@ Updated 2026-11-28. Checked items represent completed research, not working rout
 - [ ] Verify three-address station association/security with a standard third-party AP. S04–S05, S22.
 - [ ] Verify AP/STA combinations, channel behavior, reconnection, DHCP/NAT and actual forwarding performance. S03–S08, S23–S26.
 - [ ] Verify acceleration on the actual forwarding path independently of successful API return codes. S03, S14.
-- [ ] Run manual host/container checks and, only if needed, add missing tools. S31–S34.
+- [x] Record the researcher-verified operational Ubuntu 24.04 environment and completed network discovery outcomes without repeating them. S42. Individual tool validation remains scoped.
 - [ ] Record component-specific source/build/redistribution permissions before distributing any image. S13, S27–S29.
 
 ## Safety boundary
 
 No flashing, boot changes, resets, configuration changes, authentication bypass or exploits are authorized by this checklist. Future runtime gates require a separately authorized suitable test setup and an applicable recovery plan. Unresolved items are evidence blockers, not invented results.
+
+## Investigation 006 completed permitted research
+
+- [x] Inspect legitimate public firmware/source listings and record the bounded no-target-image result. S44–S45.
+- [x] Trace explicit SR213 public update branches to product HAL boundaries without querying update services. S46.
+- [x] Recover primary Wi-Fi certificate and model-specific UK/EU declarations with hashes. S47–S48.
+- [x] Narrow radio candidates without assigning exact SR213A silicon. S38, S40, S47, S49.
+- [x] Investigate matching BSP/board/UART/boot/recovery documentation and retain unresolved target gaps. S50–S51.
+- [x] Audit nested source archives for compiled binaries and validate representative fixtures. S43.
+- [ ] Obtain a legitimate compiled target image and perform the full applicable offline firmware tool suite.
+- [ ] Obtain matching Element technical-file/photo annex and exact per-band chip/revision evidence. S48.

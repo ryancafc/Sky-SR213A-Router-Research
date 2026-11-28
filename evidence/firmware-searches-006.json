@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-28",
+  "mode": "read-only public web and connected GitHub search",
+  "web_query_groups": [
+    [
+      "site.sky.com help SR213 open source software download",
+      "site.sky.com automatic software updates Sky routers SR213",
+      "\"SR213\" \"firmware\" download bin"
+    ],
+    [
+      "\"SR213_8.10s80_DEV_sey_source_archiver.tar.bz2\"",
+      "\"SR213\" \"source_archiver\"",
+      "\"SR213\" \"XCONF\" download"
+    ],
+    [
+      "site.wiki.rdkcentral.com firmware download XCONF RDK-B",
+      "site.github.com/rdkcentral SR213 firmware upgrade",
+      "\"SR213\" \"firmware.bin\"",
+      "\"SR213\" \"image\" \"download\" firmware source"
+    ],
+    [
+      "\"SR213\" \"tar\" firmware",
+      "\"SR213\" \"GPL\" download",
+      "\"SR213A\" \"firmware\" download",
+      "site.sky.com \"Max Hub\" \"software\" \"automatically\""
+    ],
+    [
+      "site.github.com/rdkcentral \"deviceInitiatedFWDnld.sh\"",
+      "site.github.com/rdkcentral \"SR213\" \"swupdate\"",
+      "\"SR213\" \"Software Platform Kit\"",
+      "\"SR213\" \"source code\" Sky"
+    ],
+    [
+      "\"SR213\" \"firmware\" \"file\" download -site:helpforum.sky.com -site:reddit.com",
+      "\"SR213\" \"source\" \"download\" -site:scribd.com -site:congress.gov -site:helpforum.sky.com -site:reddit.com",
+      "\"SR213\" \"image.bin\" OR \"squashfs\" OR \"rootfs\" OR \"ubi\""
+    ],
+    [
+      "\"SR213_8.6p4s1_PROD_sey\"",
+      "\"SR213\" \"firmware\" \"download\" site:github.com",
+      "\"SR213A\" \"firmware\" site:github.com",
+      "\"SR213\" \"GPL\" site:sky.it"
+    ]
+  ],
+  "results_scope": "First six groups returned a mixture of public Sky product/support discussions, official listing/documentation and RDK code, and unrelated identifiers; no legitimate compiled target image established. Last group returned empty search results. Combined results do not give per-query hit counts.",
+  "github_searches": [
+    {
+      "query": "SR213",
+      "repository": "rdkcentral/rdkb-CcspPandM",
+      "observed_results": 0
+    },
+    {
+      "query": "SR213 firmware",
+      "org": "rdkcentral",
+      "observed": "Exact-model xconf-client source and other reference code"
+    },
+    {
+      "query": "SR213 deviceInitiatedFWDnld",
+      "org": "rdkcentral",
+      "observed_results": 0
+    },
+    {
+      "query": "XconfHttpDl",
+      "repository": "rdkcentral/xconf-client",
+      "observed": "Build/C source and scripts"
+    },
+    {
+      "query": "SR213",
+      "repository": "rdkcentral/xconf-client",
+      "observed": "xb6_firmwareDwnld.sh"
+    }
+  ],
+  "operator_endpoints_queried": false,
+  "compiled_target_image_obtained": false,
+  "blocked_retrievals": []
+}

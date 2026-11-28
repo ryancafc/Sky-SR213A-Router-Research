@@ -22,6 +22,8 @@ Status applies to a **native SR213A deployment**, not to an ordinary supported O
 | Hardware acceleration | Generic SoC packet engine; Wi-Fi offload hook no-op | Not demonstrated | May be retained with matching vendor datapath | S03, S14; unknown integration/performance |
 | Custom dashboard | Original RoomHub application/API design possible | Feasible once platform works | Feasible with constrained local management APIs | S11–S12, S24–S26; medium integration judgment |
 | Legal availability | Public middleware licenses observed; missing vendor rights unspecified | Component audit required | Component/SDK/firmware audit required | S13, S27–S29; no blanket redistribution permission |
-| Tool environment | Restricted namespace, some tools installed | Offline docs/source analysis available | Offline docs/source analysis available | S34–S35; high; manual host/container commands supplied |
+| Tool environment | Ubuntu 24.04 research environment reported operational; previous session restrictions historical | Offline research available; individual tools/artifacts assessed separately | Same | S42; supplied verified status; no new router tests |
 
 No row marked conditional or unverified is a working-hardware claim. No router boot, flashing, throughput benchmark or wireless association was performed. The historical reference DTB used to validate DTC is not RoomHub firmware. [S00, S34–S35; high scope.]
+
+Investigation 006 adds [official certification and update-source evidence](investigations/006.md), S43–S51. A public target firmware image, exact radio chip IDs, release-matched board BSP and target recovery remain unresolved. Upstream compiled test fixtures do not change native deployment status.

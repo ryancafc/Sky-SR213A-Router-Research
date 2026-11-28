@@ -1,6 +1,12 @@
 # Execution environment and manual tool preparation
 
-**This session has Bazzite filesystem access through a restricted execution environment, not an unrestricted host terminal.** The observed restrictions do not establish that the physical host, Podman installation or router networking is broken. No separately exposed host-terminal or desktop-control capability was available to this chat. [S34; high observation, exact sandbox implementation/location not established.](../evidence/SOURCES.md)
+## Investigation 006 status
+
+The researcher reports the Ubuntu 24.04 research environment is operational. The completed network results are carried forward in [Investigation 005](investigations/005.md), S42. They were accepted without repeating discovery tests. The restrictions and installation instructions below describe the earlier Investigation 004 session; they are historical observations and do not override the newer operational report. Tool-specific analysis in Investigation 006 is documented separately, without assuming every previously installed wrapper works.
+
+## Historical Investigation 004 session
+
+**The Investigation 004 session had Bazzite filesystem access through a restricted execution environment, not an unrestricted host terminal.** The observed restrictions do not establish that the physical host, Podman installation or router networking is broken. No separately exposed host-terminal or desktop-control capability was available to this chat. [S34; high observation, exact sandbox implementation/location not established.](../evidence/SOURCES.md)
 
 ## What was verified
 

@@ -380,6 +380,102 @@
       "locator": "240-320; gateway/extender service switching around 800-910",
       "confidence": "high reference policy; actual target role/configuration unknown",
       "scope": "Wireless station use depends on role, Ethernet backhaul and platform flags"
+    },
+    {
+      "id": "S42",
+      "title": "Investigation 005 operational results supplied for Investigation 006",
+      "kind": "user-verified-report",
+      "revision": "2026-11-28",
+      "locator": "docs/investigations/005.md",
+      "confidence": "high as supplied verified results; not independently repeated",
+      "scope": "Operational Ubuntu 24.04 research environment, ICMP/SSH/Telnet/SSDP outcomes and bounded passive-capture counts; no additional identifiers"
+    },
+    {
+      "id": "S43",
+      "title": "Investigation 006 recursive local source-archive audit",
+      "kind": "offline-artifact-audit",
+      "locator": "evidence/archive-audit-006.json",
+      "confidence": "high for inspected bytes and validated fixture formats; bounded coverage",
+      "scope": "Three nonmatching DEV source archives; compiled fixtures do not identify the production router",
+      "revision": "Retrieved/recorded 2026-11-28"
+    },
+    {
+      "id": "S44",
+      "title": "Sky automatic maintenance documentation and linked Max Hub illustration",
+      "url": "https://www.sky.com/help/articles/automatic-software-updates-for-sky-routers",
+      "locator": "Embedded public article data, Max Hub version and popup asset",
+      "confidence": "high publisher text and downloaded asset bytes",
+      "scope": "Automatic updates and version 8.6p4s1; linked JPEG is not firmware",
+      "revision": "Retrieved/recorded 2026-11-28"
+    },
+    {
+      "id": "S45",
+      "title": "Official Sky source-software indexes and download listings",
+      "url": "https://www.sky.com/opensourcesoftware",
+      "locator": "SkyHub, SkyBroadbandHub, SkyQHub, Router and SkyConnectivity listings",
+      "confidence": "high for inspected listings; bounded negative search",
+      "scope": "Source-obtainment documentation and older model kits; no legitimate SR213/SR213A compiled image established",
+      "revision": "Retrieved/recorded 2026-11-28"
+    },
+    {
+      "id": "S46",
+      "title": "RDK XConf client SR213 update integration",
+      "url": "https://github.com/rdkcentral/xconf-client/blob/8772b057dbe544b8f19ce9e2d7ffe939fea110a8/scripts/xb6_firmwareDwnld.sh",
+      "revision": "8772b057dbe544b8f19ce9e2d7ffe939fea110a8",
+      "locator": "Script lines 65-73, 122-168, 416-434, 638-717, 1600-1608, 1685-1688; source/cm_http_dl.c and source/Makefile.am",
+      "confidence": "high static source observation; installed release correspondence unknown",
+      "scope": "SR213 mTLS helper, XConf metadata and vendor HAL handoff; no service queried or updater executed"
+    },
+    {
+      "id": "S47",
+      "title": "Official Wi-Fi Alliance SR213 certificate WFA121352",
+      "url": "https://api.cert.wi-fi.org/api/certificate/download/public?variantId=116497",
+      "revision": "Certification 2023-03-30; retrieved 2026-11-28",
+      "locator": "Pages 1-2; variant 116497",
+      "confidence": "high for certified SR213 configuration; SR213A applicability unknown",
+      "scope": "4 Tx/4 Rx each band, 5 GHz 160 MHz, Linux 4.19.235, component firmware 1725.27701; no silicon identifiers"
+    },
+    {
+      "id": "S48",
+      "title": "Official Sky UK and EU/NI SR213/SR213A declarations",
+      "url": "https://www.sky.com/help/articles/declaration-of-conformity-max-hub-uk",
+      "related_urls": [
+        "https://www.sky.com/help/articles/declaration-of-conformity-max-hub-eu"
+      ],
+      "locator": "Model-specific PDFs linked from the official indexes; exact PDF URLs/hashes in artifact-provenance-006.json",
+      "confidence": "high manufacturer declarations; underlying technical-file contents unknown",
+      "scope": "SR213A model variants, dated declarations and Element certificates; no PCB photo or chip ID recovered",
+      "revision": "Retrieved/recorded 2026-11-28"
+    },
+    {
+      "id": "S49",
+      "title": "Broadcom BCM6710 and BCM6715 manufacturer descriptions",
+      "url": "https://www.broadcom.com/products/wireless/wireless-lan-infrastructure/bcm6710",
+      "related_urls": [
+        "https://www.broadcom.com/products/wireless/wireless-lan-infrastructure/bcm6715"
+      ],
+      "locator": "Stream counts and 160 MHz features",
+      "confidence": "high catalog descriptions; no target assignment",
+      "scope": "Candidate consistency checks only; three-stream BCM6710 alone cannot supply certified SR213 4x4 on a band",
+      "revision": "Retrieved/recorded 2026-11-28"
+    },
+    {
+      "id": "S50",
+      "title": "Broadcom-authored upstream BCM63158 U-Boot support",
+      "url": "https://github.com/u-boot/u-boot/commit/61546e7cda036a57e8af9524203d42746ab87cef",
+      "revision": "61546e7cda036a57e8af9524203d42746ab87cef; authored 2022-08-22",
+      "locator": "Commit description and reference platform support",
+      "confidence": "high reference support; Sky bootloader identity unknown",
+      "scope": "CPU/memory/PL011 and reference console/loading description; no Sky recovery procedure"
+    },
+    {
+      "id": "S51",
+      "title": "Investigation 006 bounded board/BSP searches and reference provenance",
+      "kind": "bounded-public-source-search",
+      "locator": "evidence/bsp-searches-006.json and artifact-provenance-006.json",
+      "confidence": "high returned scope; negative results are not global absence",
+      "scope": "SR213/SR213A, boardparms, DTS/DTSI and XBOOT; middleware hits do not provide release-matched board support",
+      "revision": "Retrieved/recorded 2026-11-28"
     }
   ]
 }

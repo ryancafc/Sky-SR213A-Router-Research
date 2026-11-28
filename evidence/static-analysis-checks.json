@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-28",
+  "kind": "bounded static source assertions",
+  "passed": true,
+  "target_runtime_test": false,
+  "checks": [
+    {
+      "name": "offload hook contains only successful return",
+      "passed": true,
+      "sources": [
+        "S03"
+      ],
+      "scope": "Static function body only; no inference about other datapath code"
+    },
+    {
+      "name": "apsta function and caller lie within explicit MLO guards",
+      "passed": true,
+      "sources": [
+        "S03"
+      ],
+      "scope": "Lexical guard check; not target preprocessing"
+    },
+    {
+      "name": "HUB6 map contains exactly eight role rows",
+      "passed": true,
+      "sources": [
+        "S02"
+      ],
+      "scope": "Reference mapping, not enumerated target interfaces"
+    },
+    {
+      "name": "HUB6 mapping includes both station role names",
+      "passed": true,
+      "sources": [
+        "S02"
+      ],
+      "scope": "Reference role names only"
+    },
+    {
+      "name": "connect path delegates to nl80211",
+      "passed": true,
+      "sources": [
+        "S04"
+      ],
+      "scope": "Static call edge"
+    },
+    {
+      "name": "normal station connection request and fields exist",
+      "passed": true,
+      "sources": [
+        "S05"
+      ],
+      "scope": "Does not verify driver acceptance or authentication"
+    },
+    {
+      "name": "four-address config key is parsed",
+      "passed": true,
+      "sources": [
+        "S04",
+        "S05"
+      ],
+      "scope": "Actual configuration value not read"
+    },
+    {
+      "name": "station-manager event handler is a skeleton",
+      "passed": true,
+      "sources": [
+        "S10"
+      ],
+      "scope": "Specific pinned file/revision"
+    },
+    {
+      "name": "mesh retry and mode-dependent DHCP check exist",
+      "passed": true,
+      "sources": [
+        "S08"
+      ],
+      "scope": "Not standalone WAN or measured reliability"
+    },
+    {
+      "name": "service routing distinguishes station and backhaul",
+      "passed": true,
+      "sources": [
+        "S07"
+      ],
+      "scope": "Reference policy selection"
+    },
+    {
+      "name": "prior reference DTS content matches pinned upstream blob after final-newline normalization",
+      "passed": true,
+      "sources": [
+        "S15"
+      ],
+      "scope": "Canonical text hash, not literal prior saved-file bytes"
+    }
+  ]
+}

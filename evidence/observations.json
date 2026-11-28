@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-28",
+  "observations": [
+    {
+      "id": "C01",
+      "claim": "BCM63158 is the strongest SoC candidate for the reported SR213A HUB6 v2; exact board identification remains unverified.",
+      "sources": [
+        "S00",
+        "S01"
+      ],
+      "scope": "target association",
+      "confidence": "medium",
+      "verification": "SR213-derived helper flags; not a matching board manifest"
+    },
+    {
+      "id": "C02",
+      "claim": "The upstream BCM63158 reference DTSI describes four ARM64 Brahma-B53 CPU nodes and PSCI enablement.",
+      "sources": [
+        "S15"
+      ],
+      "scope": "BCM63158 reference platform",
+      "confidence": "high",
+      "verification": "source observation; not target core-state measurement"
+    },
+    {
+      "id": "C03",
+      "claim": "Manufacturer nominal CPU description is 1.5 GHz; the reported target 1600 MHz reading is unresolved.",
+      "sources": [
+        "S00",
+        "S38"
+      ],
+      "scope": "platform versus reported target",
+      "confidence": "high for descriptions; unknown cause",
+      "verification": "no OPP/DVFS or physical clock measurement"
+    },
+    {
+      "id": "C04",
+      "claim": "BCM43684 is a companion-radio candidate only; neither band's exact chip/revision has been identified.",
+      "sources": [
+        "S02",
+        "S38",
+        "S40"
+      ],
+      "scope": "target radio hypothesis",
+      "confidence": "low",
+      "verification": "generic manufacturer pairing, no chip IDs"
+    },
+    {
+      "id": "C05",
+      "claim": "The SR213 reference profile maps AP, backhaul AP and station VAPs across wl0/wl1 and selects DHD.",
+      "sources": [
+        "S02"
+      ],
+      "scope": "reference profile",
+      "confidence": "high",
+      "verification": "source table, no live interfaces enumerated"
+    },
+    {
+      "id": "C06",
+      "claim": "The reference HAL has SSID/BSSID selection, station iftype and a non-emulator NL80211_CMD_CONNECT path.",
+      "sources": [
+        "S04",
+        "S05"
+      ],
+      "scope": "static connection implementation",
+      "confidence": "high",
+      "verification": "connection request path; not completed association/authentication"
+    },
+    {
+      "id": "C07",
+      "claim": "The explicit shared Broadcom apsta-enable function and its pre-init invocation are guarded by MLO_ENAB.",
+      "sources": [
+        "S03"
+      ],
+      "scope": "reference compilation",
+      "confidence": "high",
+      "verification": "actual HUB6 flags and firmware behavior unknown"
+    },
+    {
+      "id": "C08",
+      "claim": "Four-address station behavior is configuration-dependent; ordinary routed client use and transparent backhaul are distinct.",
+      "sources": [
+        "S04",
+        "S05",
+        "S22"
+      ],
+      "scope": "reference configuration and protocol design",
+      "confidence": "high",
+      "verification": "actual target configuration not read"
+    },
+    {
+      "id": "C09",
+      "claim": "Mesh extender code contains retry and DHCP-status checks, with mode-specific exclusions and separate DHCP ownership.",
+      "sources": [
+        "S08",
+        "S41"
+      ],
+      "scope": "reference control policy",
+      "confidence": "high",
+      "verification": "not standalone wireless WAN integration or runtime reliability"
+    },
+    {
+      "id": "C10",
+      "claim": "The named station-manager app is a skeleton at the inspected revision.",
+      "sources": [
+        "S10"
+      ],
+      "scope": "specific source file/revision",
+      "confidence": "high",
+      "verification": "does not negate other extender reconnection code"
+    },
+    {
+      "id": "C11",
+      "claim": "No Sky-only vendor allowlist was identified in the inspected direct connect functions; full-product interoperability remains unknown.",
+      "sources": [
+        "S04",
+        "S05"
+      ],
+      "scope": "bounded source trace",
+      "confidence": "high observation; medium feasibility",
+      "verification": "no arbitrary-AP tests or whole-firmware absence claim"
+    },
+    {
+      "id": "C12",
+      "claim": "platform_set_offload_mode returns success without configuring offload in the inspected Broadcom source.",
+      "sources": [
+        "S03"
+      ],
+      "scope": "specific Wi-Fi HAL hook",
+      "confidence": "high",
+      "verification": "not an Ethernet acceleration implementation or proof offload is absent elsewhere"
+    },
+    {
+      "id": "C13",
+      "claim": "Public Linux/U-Boot BCM963158 reference support does not supply the SR213A board DTS, full datapath, storage layout or boot policy.",
+      "sources": [
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "scope": "platform support boundary",
+      "confidence": "high",
+      "verification": "no target firmware build or boot"
+    },
+    {
+      "id": "C14",
+      "claim": "RDK-B is the preferred conditional vendor-integration research path; OpenWrt is suitable for feature prototyping on supported hardware.",
+      "sources": [
+        "S01",
+        "S02",
+        "S12",
+        "S13",
+        "S20",
+        "S24",
+        "S25",
+        "S26",
+        "S30"
+      ],
+      "scope": "engineering recommendation",
+      "confidence": "medium conditional judgment",
+      "verification": "depends on matching obtainable BSP; neither target OS currently established"
+    },
+    {
+      "id": "C15",
+      "claim": "This shell has restricted Bazzite filesystem access, an active seccomp filter and denied IPv4 socket creation.",
+      "sources": [
+        "S34"
+      ],
+      "scope": "current execution environment",
+      "confidence": "high",
+      "verification": "does not diagnose unrestricted host networking or container state"
+    },
+    {
+      "id": "C16",
+      "claim": "No router packets, configuration changes, resets, exploits or firmware flashes were performed.",
+      "sources": [
+        "S00",
+        "S34"
+      ],
+      "scope": "Investigations 003 and 004 actions",
+      "confidence": "high",
+      "verification": "offline/source work and zero-packet socket capability checks only"
+    },
+    {
+      "id": "C17",
+      "claim": "Matching BSP availability and per-component firmware/vendor redistribution rights are unresolved.",
+      "sources": [
+        "S12",
+        "S13",
+        "S27",
+        "S28",
+        "S29",
+        "S35"
+      ],
+      "scope": "dependency and publication boundary",
+      "confidence": "high that evidence is missing",
+      "verification": "no blanket license or access assumed"
+    }
+  ]
+}

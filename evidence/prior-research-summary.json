@@ -1,0 +1,42 @@
+{
+  "investigation": "003",
+  "date": "2026-11-28",
+  "recipe_archives_inspected": 340,
+  "selected_source_members_inspected": 92,
+  "source_archives": [
+    {
+      "filename": "SR213_8.10s80_DEV_sey_source_archiver.tar.bz2",
+      "size_bytes": 375603432,
+      "sha256": "25ef3533c98787ee1b49c21f6568653d191139b13cc76b50d8bb7de9f98be077",
+      "provenance": "Pre-existing local GPL research input; original publisher download provenance and exact release match not independently recovered"
+    },
+    {
+      "filename": "SR213_8.7p5s2_DEV_sey_source_archiver.tar.bz2",
+      "size_bytes": 375036361,
+      "sha256": "31f3fb791b4fd7203addbbd3e39686f0217ad51c8f489bf5d8a370e105090cbb",
+      "provenance": "Pre-existing local GPL research input; original publisher download provenance and exact release match not independently recovered"
+    },
+    {
+      "filename": "SR213_99.99p99s39_DEV_sey_source_archiver.tar.bz2",
+      "size_bytes": 250162311,
+      "sha256": "c2306ada66f2f3f3c09ecc0f5b36c51ffaa8dfadf1aaf18d97fa908a110194a4",
+      "provenance": "Pre-existing local GPL research input; original publisher download provenance and exact release match not independently recovered"
+    }
+  ],
+  "outer_compression": "gzip despite bz2 filename suffix",
+  "exact_release_match": false,
+  "target_firmware_label": "SR213_8.6p4s1_PROD_sey",
+  "native_tools_added_in_003": [
+    "DTC 1.6.1 from 310 upstream-verified source files",
+    "project-local wrapper for existing Flatpak Tshark"
+  ],
+  "preservation_rechecked_in_004": {
+    "os_files_checked": 104,
+    "source_archives_checked": 3,
+    "changed_or_missing_count": 0,
+    "passed": true,
+    "scope": "OS files outside build/node_modules/git internals and three source archives; other build trees were not byte-hashed"
+  },
+  "router_packets_sent": 0,
+  "public_artifact_policy": "No raw captures, device identifiers, configurations, firmware images or GPL archives included"
+}

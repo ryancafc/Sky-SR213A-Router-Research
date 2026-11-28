@@ -1,0 +1,385 @@
+{
+  "date": "2026-11-28",
+  "policy": "Metadata and original summaries only; no raw configurations, firmware, credentials or unique device identifiers.",
+  "sources": [
+    {
+      "id": "S00",
+      "title": "Sanitized target observations carried from Investigation 003",
+      "kind": "user-report-and-captured-ui",
+      "revision": "Investigation 003, 2026-11-28",
+      "locator": "Reported model/revision/version and numeric UI labels only",
+      "confidence": "high for reported/captured labels; physical components unverified",
+      "scope": "SR213A label observations; no unique identifiers published"
+    },
+    {
+      "id": "S01",
+      "title": "SR213-derived VLAN manager coverage configuration",
+      "url": "https://github.com/rdkcentral/vlan-manager/blob/b5909a1838c5de13c86dee07fd9178a21a672fbf/cov_docker_script/configure_options.conf",
+      "revision": "b5909a1838c5de13c86dee07fd9178a21a672fbf",
+      "locator": "1-3, 28-45, Ethernet feature defines",
+      "confidence": "high source observation; medium exact-board association",
+      "scope": "Helper says flags derive from SR213 compile log; mixed product flags; not release manifest"
+    },
+    {
+      "id": "S02",
+      "title": "RDK HAL HUB6 mapping and driver profile",
+      "url": "https://github.com/rdkcentral/rdk-wifi-hal/blob/626b49870bc94512763475d195d730821c641918/src/wifi_hal_nl80211_utils.c",
+      "revision": "626b49870bc94512763475d195d730821c641918",
+      "locator": "341-350, 429-432, 998-1001",
+      "confidence": "high source observation; unknown runtime activation",
+      "scope": "Eight mapped VAPs, DHD profile, two reference radios"
+    },
+    {
+      "id": "S03",
+      "title": "Broadcom platform implementation",
+      "url": "https://github.com/rdkcentral/rdk-wifi-hal/blob/626b49870bc94512763475d195d730821c641918/platform/broadcom/platform.c",
+      "revision": "626b49870bc94512763475d195d730821c641918",
+      "locator": "81-84; 477-1017; 1042-1053; 2545-2558; 2755-2811; 2842-2886; 3466-3469",
+      "confidence": "high static source observation; target build unknown",
+      "scope": "MLO-only apsta enable; station settings; SR213 hook; offload hook is no-op"
+    },
+    {
+      "id": "S04",
+      "title": "HAL station creation, connect selection and four-address configuration",
+      "url": "https://github.com/rdkcentral/rdk-wifi-hal/blob/626b49870bc94512763475d195d730821c641918/src/wifi_hal.c",
+      "revision": "626b49870bc94512763475d195d730821c641918",
+      "locator": "1159-1211; 1344-1395; 1634-1643; 1808-1850; 1921-1929",
+      "confidence": "high source observation; untested on target",
+      "scope": "Scan/explicit AP selection; station validation; four-address setting; supplicant initialization has build guards"
+    },
+    {
+      "id": "S05",
+      "title": "HAL nl80211 station and security path",
+      "url": "https://github.com/rdkcentral/rdk-wifi-hal/blob/626b49870bc94512763475d195d730821c641918/src/wifi_hal_nl80211.c",
+      "revision": "626b49870bc94512763475d195d730821c641918",
+      "locator": "10264-10338; 11615-11633; 11635-12536; specifically 12346-12532",
+      "confidence": "high source observation; driver/firmware behavior unverified",
+      "scope": "Set station iftype/optional 4ADDR; separate emulator/Banana Pi branch; regular NL80211_CMD_CONNECT; optional Multi-AP IE"
+    },
+    {
+      "id": "S06",
+      "title": "HAL connection event processing",
+      "url": "https://github.com/rdkcentral/rdk-wifi-hal/blob/626b49870bc94512763475d195d730821c641918/src/wifi_hal_nl80211_events.c",
+      "revision": "626b49870bc94512763475d195d730821c641918",
+      "locator": "Connection-status callbacks around 692-699 and 896-907; command dispatch 1894-1905",
+      "confidence": "high source observation; no event captured from router",
+      "scope": "Event callback architecture only"
+    },
+    {
+      "id": "S07",
+      "title": "OneWifi VAP service routing",
+      "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/core/services/vap_svc.c",
+      "revision": "ba6172ccf2307e436d975d2339b938c99182c72d",
+      "locator": "349-375; 283-299",
+      "confidence": "high source observation; running service selection unverified",
+      "scope": "mesh_sta names select extender service; mesh_backhaul names select gateway service"
+    },
+    {
+      "id": "S08",
+      "title": "OneWifi mesh extender connection state machine",
+      "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/core/services/vap_svc_mesh_ext.c",
+      "revision": "ba6172ccf2307e436d975d2339b938c99182c72d",
+      "locator": "413-471; 692-785; 1218-1299; 1407-1456; 1947-1960; 2161-2335",
+      "confidence": "high source observation; no end-to-end target validation",
+      "scope": "AP candidates, connection/retry, IP-status checks; mesh DHCP ownership; some checks excluded in Multi-AP modes"
+    },
+    {
+      "id": "S09",
+      "title": "OneWifi mesh gateway VAP service",
+      "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/core/services/vap_svc_mesh_gw.c",
+      "revision": "ba6172ccf2307e436d975d2339b938c99182c72d",
+      "locator": "28-41; 62-84",
+      "confidence": "high source observation",
+      "scope": "Gateway backhaul AP VAP management; not the same function as extender uplink"
+    },
+    {
+      "id": "S10",
+      "title": "OneWifi station-manager app skeleton",
+      "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/apps/sta_mgr/wifi_sta_mgr.c",
+      "revision": "ba6172ccf2307e436d975d2339b938c99182c72d",
+      "locator": "32-49",
+      "confidence": "high source observation",
+      "scope": "Event/deinit routines return success without implementing reconnect; init calls app_init"
+    },
+    {
+      "id": "S11",
+      "title": "OneWifi porting guide",
+      "url": "https://wiki.rdkcentral.com/spaces/RDK/pages/288003769/Porting%2BGuide%2B-%2BOneWifi",
+      "revision": "retrieved 2026-11-28; dated 2025-03-26 WIP document",
+      "locator": "Architecture, operational modes, platform layers and build-flag caveats",
+      "confidence": "high for reference guidance; historical platform notes are not current SR213A facts",
+      "scope": "RDK middleware/SoC integration boundaries"
+    },
+    {
+      "id": "S12",
+      "title": "RDK-B SoC porting guide",
+      "url": "https://wiki.rdkcentral.com/spaces/RDK/pages/182751027/RDK-B%2B-SoC%2BPorting%2BGuide",
+      "revision": "retrieved 2026-11-28; dated 2022-06-28",
+      "locator": "Steps 1-6 and platform HAL descriptions",
+      "confidence": "high for architectural preconditions; old version suggestions not adopted",
+      "scope": "Working Linux/drivers, compatible build flags and SoC/OEM layers required"
+    },
+    {
+      "id": "S13",
+      "title": "RDK guidance for SoC vendors",
+      "url": "https://wiki.rdkcentral.com/spaces/RDK/pages/175118709/For%2BSoc%2BVendors%2BRDK-B",
+      "revision": "retrieved 2026-11-28; dated 2025-07-08",
+      "locator": "Licensing, device manifests, SoC SDK artifacts and restricted collaboration",
+      "confidence": "high for documented access/dependency boundary",
+      "scope": "Does not establish that this project has rights to any restricted Broadcom/Sky component"
+    },
+    {
+      "id": "S14",
+      "title": "Broadcom BCM63158 product description",
+      "url": "https://www.broadcom.com/products/broadband/xdsl/bcm63158",
+      "revision": "retrieved 2026-11-28",
+      "locator": "Overview and packet offload features",
+      "confidence": "high platform specification; unknown SR213A implementation",
+      "scope": "Ethernet interface resources, packet-processing engine and storage-connectivity examples; not board BOM"
+    },
+    {
+      "id": "S15",
+      "title": "Linux BCM63158 SoC device tree",
+      "url": "https://github.com/torvalds/linux/blob/7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046/arch/arm64/boot/dts/broadcom/bcmbca/bcm63158.dtsi",
+      "revision": "7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046",
+      "locator": "cpus, clocks, psci, GPIO, SPI, NAND and serial nodes",
+      "confidence": "high reference support; target identity conditional",
+      "scope": "B0 and later SoC revision; four B53 CPUs; no board-specific SR213A data",
+      "git_blob_sha1": "a441388c0cd251d7dd5381f7b559633a89693232"
+    },
+    {
+      "id": "S16",
+      "title": "Linux BCM963158 reference-board DTS",
+      "url": "https://github.com/torvalds/linux/blob/7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046/arch/arm64/boot/dts/broadcom/bcmbca/bcm963158.dts",
+      "revision": "7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046",
+      "locator": "Board model, memory, UART/SPI/NAND enablement",
+      "confidence": "high reference observation; not Sky hardware specification",
+      "scope": "Reference memory and NAND settings must not be transplanted"
+    },
+    {
+      "id": "S17",
+      "title": "Linux Broadcom BCA board bindings",
+      "url": "https://github.com/torvalds/linux/blob/7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046/Documentation/devicetree/bindings/arm/bcm/brcm%2Cbcmbca.yaml",
+      "revision": "7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046",
+      "locator": "BCM63158 compatible schema",
+      "confidence": "high reference observation",
+      "scope": "Reference-board binding does not establish a Sky DTS"
+    },
+    {
+      "id": "S18",
+      "title": "U-Boot BCM963158 reference defconfig",
+      "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/configs/bcm963158_defconfig",
+      "revision": "40bafcab3bea0511eb3925da2f0fdc1df9758e3d",
+      "locator": "Entire 748-byte reference configuration",
+      "confidence": "high reference observation; target bootloader unknown",
+      "scope": "Reference NAND and 50 MHz counter setting; not CPU clock or target boot acceptance"
+    },
+    {
+      "id": "S19",
+      "title": "U-Boot BCM63158 Kconfig",
+      "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/arch/arm/mach-bcmbca/bcm63158/Kconfig",
+      "revision": "40bafcab3bea0511eb3925da2f0fdc1df9758e3d",
+      "locator": "Reference target and SYS_SOC",
+      "confidence": "high reference observation",
+      "scope": "Generic bootloader support does not prove factory CFE/U-Boot identity"
+    },
+    {
+      "id": "S20",
+      "title": "OpenWrt repository snapshot and image definitions retained from Investigation 003",
+      "url": "https://github.com/openwrt/openwrt/tree/ec619a6d71c40631d873337fdb6bb994423e033e/target/linux",
+      "revision": "ec619a6d71c40631d873337fdb6bb994423e033e",
+      "locator": "Recursive 13,242-entry listing; target/linux/bcm4908/Makefile and image/Makefile",
+      "confidence": "high within inspected snapshot; no universal absence claim",
+      "scope": "No SR213A profile established; bcm4908 target is not automatically BCM63158 board support"
+    },
+    {
+      "id": "S21",
+      "title": "Linux Wireless Broadcom driver/firmware documentation",
+      "url": "https://wireless.docs.kernel.org/en/latest/en/users/drivers/brcm80211.html",
+      "revision": "retained from Investigation 003, 2026-11-28",
+      "locator": "Driver types, chip support and firmware/NVRAM requirements",
+      "confidence": "high general driver requirements; unidentified target chips unknown",
+      "scope": "DHD profile does not imply brcmfmac or b43 compatibility"
+    },
+    {
+      "id": "S22",
+      "title": "Linux Wireless iw documentation",
+      "url": "https://wireless.docs.kernel.org/en/latest/en/users/documentation/iw.html",
+      "revision": "retrieved 2026-11-28",
+      "locator": "Four-address AP/client section",
+      "confidence": "high general principle; DHD/SR213A capability unknown",
+      "scope": "Transparent bridging needs support at both ends; routed WAN is separate"
+    },
+    {
+      "id": "S23",
+      "title": "Linux Wireless virtual-interface documentation",
+      "url": "https://wireless.docs.kernel.org/en/latest/en/users/documentation/iw/vif.html",
+      "revision": "retrieved 2026-11-28",
+      "locator": "Virtual interfaces and driver support",
+      "confidence": "high general interface principle; not DHD capability proof",
+      "scope": "Virtual interface names do not prove usable combinations"
+    },
+    {
+      "id": "S24",
+      "title": "OpenWrt station configuration implementation",
+      "url": "https://github.com/openwrt/openwrt/blob/ec619a6d71c40631d873337fdb6bb994423e033e/package/network/config/wifi-scripts/files/lib/netifd/wireless/mac80211.sh",
+      "revision": "ec619a6d71c40631d873337fdb6bb994423e033e",
+      "locator": "Station/supplicant setup",
+      "confidence": "high software facility; target drivers unverified",
+      "scope": "General OpenWrt facilities only"
+    },
+    {
+      "id": "S25",
+      "title": "OpenWrt DHCP/DNS package",
+      "url": "https://github.com/openwrt/openwrt/blob/ec619a6d71c40631d873337fdb6bb994423e033e/package/network/services/dnsmasq/Makefile",
+      "revision": "ec619a6d71c40631d873337fdb6bb994423e033e",
+      "locator": "Package definitions",
+      "confidence": "high software facility",
+      "scope": "Not a target runtime test"
+    },
+    {
+      "id": "S26",
+      "title": "OpenWrt firewall4 masquerade template",
+      "url": "https://github.com/openwrt/firewall4/blob/master/root/usr/share/firewall4/templates/zone-masq.uc",
+      "revision": "saved from Investigation 003, retrieved 2026-11-28; mutable URL",
+      "locator": "Masquerade rule template",
+      "confidence": "high software facility",
+      "scope": "Software NAT is distinct from hardware offload"
+    },
+    {
+      "id": "S27",
+      "title": "rdk-wifi-hal license file",
+      "url": "https://github.com/rdkcentral/rdk-wifi-hal/blob/626b49870bc94512763475d195d730821c641918/LICENSE",
+      "revision": "626b49870bc94512763475d195d730821c641918",
+      "locator": "Apache-2.0 license text plus file-level notices",
+      "confidence": "high for this repository file; no blanket BSP license",
+      "scope": "Dependency/component rights need separate verification"
+    },
+    {
+      "id": "S28",
+      "title": "OneWifi license file",
+      "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/LICENSE",
+      "revision": "ba6172ccf2307e436d975d2339b938c99182c72d",
+      "locator": "Apache-2.0 license text plus file-level notices",
+      "confidence": "high for this repository file",
+      "scope": "Not a license to Sky cloud services or vendor firmware"
+    },
+    {
+      "id": "S29",
+      "title": "OpenWrt COPYING",
+      "url": "https://github.com/openwrt/openwrt/blob/ec619a6d71c40631d873337fdb6bb994423e033e/COPYING",
+      "revision": "ec619a6d71c40631d873337fdb6bb994423e033e",
+      "locator": "GPL-2.0-only project terms and other-license notice",
+      "confidence": "high declared terms; dependency-specific assessment needed",
+      "scope": "No claim that all image components share one license"
+    },
+    {
+      "id": "S30",
+      "title": "Public RDK generic Arm reference layer",
+      "url": "https://github.com/rdkcentral/meta-rdk-bsp-arm/blob/0bd0b93789f035b04444321253f73d4b7020f959/README.md",
+      "revision": "0bd0b93789f035b04444321253f73d4b7020f959",
+      "locator": "Purpose, SystemReady/EFI requirements and platform defaults",
+      "confidence": "high reference project description; target EFI support unverified",
+      "scope": "Public generic ARM RDK image is not a Sky-specific BSP"
+    },
+    {
+      "id": "S31",
+      "title": "Distrobox create command reference",
+      "url": "https://distrobox.it/usage/distrobox-create/",
+      "revision": "retrieved 2026-11-28",
+      "locator": "--name and --image options",
+      "confidence": "high documented syntax; commands not run on unrestricted host",
+      "scope": "Manual development-container workflow only"
+    },
+    {
+      "id": "S32",
+      "title": "Ubuntu Noble package catalog",
+      "url": "https://packages.ubuntu.com/noble/",
+      "revision": "retrieved 2026-11-28",
+      "locator": "gcc-aarch64-linux-gnu, binwalk, mtd-utils and miniupnpc package pages",
+      "confidence": "high for verified package pages; apt availability checked during manual install",
+      "scope": "Ubuntu 24.04 commands only; do not assume existing container distribution"
+    },
+    {
+      "id": "S33",
+      "title": "UBI Reader publisher documentation",
+      "url": "https://pypi.org/project/ubi-reader/",
+      "revision": "retrieved 2026-11-28",
+      "locator": "Installation and Python requirements",
+      "confidence": "high publisher instructions; local repaired environment not installed",
+      "scope": "Fresh virtual environment avoids cross-version site-packages reuse"
+    },
+    {
+      "id": "S34",
+      "title": "Sanitized current execution-environment observations",
+      "kind": "direct-local-observation",
+      "revision": "Investigation 004, 2026-11-28",
+      "locator": "evidence/environment-summary.json",
+      "confidence": "high observed restrictions; exact sandbox product/location unproven",
+      "scope": "Seccomp filter active, NoNewPrivs, no effective caps, one-entry UID map, IPv4 socket EPERM, no route entries"
+    },
+    {
+      "id": "S35",
+      "title": "Investigation 003 archived-source analysis and preservation results",
+      "kind": "retained-local-analysis",
+      "revision": "Investigation 003, 2026-11-28",
+      "locator": "evidence/prior-research-summary.json and docs/investigations/003.md",
+      "confidence": "high bounded offline scan results; archives not exact firmware match",
+      "scope": "340 recipes, 92 selected source members, 104 OS files, three source archives; raw artifacts excluded"
+    },
+    {
+      "id": "S36",
+      "title": "Repository baseline inspection",
+      "url": "https://github.com/ryancafc/Sky-SR213A-Router-Research",
+      "revision": "3599534f3d3a3471dedc7a7d2782b916de1c6d17",
+      "locator": "main contained only a README title at inspection",
+      "confidence": "high observed baseline",
+      "scope": "Documentation proposal only; no existing implementation replaced"
+    },
+    {
+      "id": "S37",
+      "title": "HAL build linkage",
+      "url": "https://github.com/rdkcentral/rdk-wifi-hal/blob/626b49870bc94512763475d195d730821c641918/src/Makefile.am",
+      "revision": "626b49870bc94512763475d195d730821c641918",
+      "locator": "48-55; 137-140",
+      "confidence": "high reference build dependency",
+      "scope": "libhostap/libnl/crypto and Broadcom platform selection; not a complete target SDK"
+    },
+    {
+      "id": "S38",
+      "title": "Broadcom's BCM63158 announcement",
+      "url": "https://www.globenewswire.com/news-release/2017/10/24/1152624/19933/en/update-broadcom-drives-service-provider-cpe-sku-consolidation-on-world-s-highest-performance-cpe-soc.html",
+      "revision": "2017-10-24 manufacturer announcement, retrieved 2026-11-28",
+      "locator": "CPU and BCM43684 pairing paragraph",
+      "confidence": "high manufacturer platform description; target pairing low confidence",
+      "scope": "Nominal clock and companion-radio example only"
+    },
+    {
+      "id": "S39",
+      "title": "Scoped BCM43684 driver/package searches",
+      "kind": "github-indexed-search",
+      "revision": "2026-11-28",
+      "locator": "evidence/search-summary.json",
+      "confidence": "high returned results; indexed absence is not proof of global absence",
+      "scope": "No 43684 match returned in selected upstream Broadcom driver directory or OpenWrt repo"
+    },
+    {
+      "id": "S40",
+      "title": "Broadcom 802.11ax product announcement",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-availability-industrys-first-complete",
+      "revision": "2017-08-15 announcement, retrieved 2026-11-28",
+      "locator": "BCM43684 residential-radio description",
+      "confidence": "high generic radio specification; low assignment to this board",
+      "scope": "Reference candidate context, not Sky chip identification"
+    },
+    {
+      "id": "S41",
+      "title": "OneWifi station-activation policy",
+      "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/core/wifi_ctrl.c",
+      "revision": "ba6172ccf2307e436d975d2339b938c99182c72d",
+      "locator": "240-320; gateway/extender service switching around 800-910",
+      "confidence": "high reference policy; actual target role/configuration unknown",
+      "scope": "Wireless station use depends on role, Ethernet backhaul and platform flags"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-28",
+  "source": "current local capability checks; retained Investigation 003 container error",
+  "visible_os_id": "bazzite",
+  "visible_os_version": "45",
+  "process_restrictions": {
+    "CapEff": "0000000000000000",
+    "NoNewPrivs": "1",
+    "Seccomp": "2",
+    "Seccomp_filters": "1"
+  },
+  "uid_mapping_entries": 1,
+  "uid_mapping_is_identity": false,
+  "ipv4_socket_creation": {
+    "available": false,
+    "errno": 1,
+    "message": "Operation not permitted",
+    "packets_sent": 0
+  },
+  "visible_route_entries": 0,
+  "container_runtime": "not inspected again; previous state-directory write denied by workspace boundary",
+  "unrestricted_host_terminal_exposed": false,
+  "physical_location_or_sandbox_implementation": "not independently established",
+  "tools_rechecked": {
+    "ghidra_flatpak": "12.1.3 installed",
+    "wireshark_flatpak": "4.6.10 installed",
+    "project_dtc": "1.6.1 executes",
+    "project_tshark": "4.6.10 executes",
+    "gdb": "ARM and AArch64 architecture selection succeeds",
+    "qemu_aarch64_user": "11.1.3 executes"
+  },
+  "not_on_checked_path": [
+    "arm-linux-gnueabihf-gcc",
+    "aarch64-linux-gnu-gcc",
+    "qemu-system-aarch64",
+    "qemu-system-arm",
+    "mtdinfo",
+    "ubinfo",
+    "upnpc"
+  ],
+  "scope": "No raw configs, arguments, environment variable values, hostnames, personal paths or namespace inode IDs included."
+}

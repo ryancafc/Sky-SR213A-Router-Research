@@ -1,0 +1,153 @@
+{
+  "status": "passed",
+  "date": "2026-11-28",
+  "files_checked": 27,
+  "source_records": 42,
+  "observations_checked": 17,
+  "local_links_checked": 73,
+  "allowed_formats": "UTF-8 Markdown, JSON, Python and shell scripts only",
+  "checks": [
+    "relative links and explicit anchors",
+    "JSON parse",
+    "source IDs and observation confidence/scope",
+    "Python syntax",
+    "bash syntax",
+    "identifier/token/path patterns",
+    "text-only file allowlist"
+  ],
+  "manual_review": "Original prose and sanitized metadata reviewed; no raw router payloads, firmware, vendor source archives or example configuration identifiers selected.",
+  "limits": "No runtime target compatibility, firmware build/boot or router-network test; pattern scan does not prove arbitrary data is anonymous.",
+  "errors": [],
+  "manifest_excluding_this_report": [
+    {
+      "path": "ACTIVITY_LOG.md",
+      "sha256": "5e4a54f29fc8eead9d3efcb97e0e6a53cd9e385970f48fde1de6f95278206e4e",
+      "size_bytes": 5044
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "f7a40c89c46eb95ff1ac13fd9b0079bfa2745984984e8b3146e57bb9f2a32b2e",
+      "size_bytes": 1665
+    },
+    {
+      "path": "README.md",
+      "sha256": "d26df3810619e06b28386ac9b71796c3a5059b939c8dce557d90a1dcb56882cb",
+      "size_bytes": 3253
+    },
+    {
+      "path": "RESEARCH_CHECKLIST.md",
+      "sha256": "96063582f0d6362610578a0364edf57540c3b47704e57895d1b7f390ec5635df",
+      "size_bytes": 3435
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "2b2d209210ca5db2af7f9a967f5254f335c02a9d79e39c6f8f212fcc2903a205",
+      "size_bytes": 2750
+    },
+    {
+      "path": "docs/bcm63158-platform.md",
+      "sha256": "dcb5d822479e5c2f374e0858269c2c45f01e8923a541f33710ba792181ac5c63",
+      "size_bytes": 7158
+    },
+    {
+      "path": "docs/broadcom-dhd-architecture.md",
+      "sha256": "0ec05c0d283c1d639161765e1ac898a2e0416e0eabac634d773fd1a66dff3c1a",
+      "size_bytes": 8309
+    },
+    {
+      "path": "docs/compatibility-matrix.md",
+      "sha256": "b8d5856c0641b78e75d2c140b2fb62027c19a90124d225f8a82d66f473ad2fd2",
+      "size_bytes": 4265
+    },
+    {
+      "path": "docs/hardware-specification.md",
+      "sha256": "37f6e63f29d5d3bcd93e90db5bf524d410330f2c48553c2222a1107c035875c0",
+      "size_bytes": 3388
+    },
+    {
+      "path": "docs/investigations/003.md",
+      "sha256": "f6af09ce6948580b3df534d7c842fac9dabf88957699a5501bc650fcb10c64a8",
+      "size_bytes": 3124
+    },
+    {
+      "path": "docs/investigations/004.md",
+      "sha256": "ac74ee9c13331fc73dd7c832deea14d241ebddf339621777a6d644cd8a5313b8",
+      "size_bytes": 4442
+    },
+    {
+      "path": "docs/openwrt-vs-rdkb.md",
+      "sha256": "57ff6671eb9f4c8da2153cf16479e2f47265cfd843c27c05f4dbfba289c9c130",
+      "size_bytes": 6590
+    },
+    {
+      "path": "docs/publication-review.md",
+      "sha256": "9144d21066eb4569d97267ff0f36b61a7576f0869b1bfce0d1df62fa0fb08cd8",
+      "size_bytes": 2914
+    },
+    {
+      "path": "docs/research-environment.md",
+      "sha256": "13749c94b065fa6300281d9bd8371fd2247dcd0331105291b6aaffbf36be02d0",
+      "size_bytes": 7883
+    },
+    {
+      "path": "docs/wireless-wan-feasibility.md",
+      "sha256": "c735e5ce1afc95f770d05095a85c5f78dd178862c782ff507ba348a2420cbbac",
+      "size_bytes": 5879
+    },
+    {
+      "path": "evidence/SOURCES.md",
+      "sha256": "69530fcaa4a2e1566fc162b7cd8a4d7af9aef0255a553f75986a71c963d229c1",
+      "size_bytes": 18045
+    },
+    {
+      "path": "evidence/environment-summary.json",
+      "sha256": "6dc3d348a0ae5f1390dea88c7d27331bc09dd714425ff2d289549640cc2423d9",
+      "size_bytes": 1392
+    },
+    {
+      "path": "evidence/observations.json",
+      "sha256": "18cca59d972b2740c1afcbf268c3d0931ffe4ae0a8971232bbf96f2a0b817a8d",
+      "size_bytes": 6564
+    },
+    {
+      "path": "evidence/prior-research-summary.json",
+      "sha256": "3150144a926d4f0dcf4a3137fb0c5b5f289364526f32caced3ad4926dad291bc",
+      "size_bytes": 1943
+    },
+    {
+      "path": "evidence/repository-baseline.json",
+      "sha256": "f06ff312bf8dc3a0e628cc09ae1dd29791230f878647591c4733a82a42d24aeb",
+      "size_bytes": 546
+    },
+    {
+      "path": "evidence/search-summary.json",
+      "sha256": "60333448aeb98e6f3833e19f24d1e04a07c92d3a6c99a64058d8351e62d0a78a",
+      "size_bytes": 6400
+    },
+    {
+      "path": "evidence/sources.json",
+      "sha256": "5dc1da79ac1e5d691842953b895a907c2c8c1922828f9b00ccd75638ade0d00f",
+      "size_bytes": 20651
+    },
+    {
+      "path": "evidence/static-analysis-checks.json",
+      "sha256": "be5b9970abc4f6779cab0cbb067adb3be04321e837231bf2ffc0393f6a743ff5",
+      "size_bytes": 2370
+    },
+    {
+      "path": "scripts/inspect-research-environment.sh",
+      "sha256": "d8ce9714fa7c794a0721b91fbf9c1883dc3b66cd4fc782d25d066874b59ecd17",
+      "size_bytes": 1987
+    },
+    {
+      "path": "scripts/prepare-ubuntu-research-tools.sh",
+      "sha256": "c61b2808629e604e37631a9e4d79496f02e708afa8a06b62b7439f61461d70a8",
+      "size_bytes": 1759
+    },
+    {
+      "path": "scripts/validate-publication.py",
+      "sha256": "94f233e71b71c2b7d037114b78eb166562eb6da9ba84b6692267227ef3b39e81",
+      "size_bytes": 5819
+    }
+  ]
+}

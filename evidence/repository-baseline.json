@@ -1,0 +1,14 @@
+{
+  "repository": "ryancafc/Sky-SR213A-Router-Research",
+  "date": "2026-11-28",
+  "base_branch": "main",
+  "base_commit": "3599534f3d3a3471dedc7a7d2782b916de1c6d17",
+  "base_tree": "f6796b62d05cd1584e855c75d7bfc00456176d39",
+  "observed_files": [
+    {
+      "path": "README.md",
+      "content_summary": "Repository title only"
+    }
+  ],
+  "change_scope": "Original research documentation, sanitized evidence metadata and manual development-tool helper scripts; preserve existing history; no firmware/configuration/source-archive payloads."
+}

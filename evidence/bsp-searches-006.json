@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-28",
+  "scope": "Bounded indexed searches, not a global inventory. Connector multiword matching returned unrelated substrings; no global absence conclusion.",
+  "searches": [
+    {
+      "query": "SR213 in rdkcentral (20 results)",
+      "returned": 20,
+      "primary_results": [
+        {
+          "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/core/wifi_mgr.c",
+          "path": "source/core/wifi_mgr.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/db/wifi_db.c",
+          "path": "source/db/wifi_db.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/core/services/vap_svc_private.c",
+          "path": "source/core/services/vap_svc_private.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/core/services/vap_svc.c",
+          "path": "source/core/services/vap_svc.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/core/wifi_ctrl.c",
+          "path": "source/core/wifi_ctrl.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/scripts/OneWiFi_Selfheal.sh",
+          "path": "scripts/OneWiFi_Selfheal.sh"
+        },
+        {
+          "url": "https://github.com/rdkcentral/webconfig/blob/61bd6438550ccfcc649a677f08e201672f27b4d2/http/rootdocument_handler.go",
+          "path": "http/rootdocument_handler.go"
+        },
+        {
+          "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/core/services/vap_svc_public.c",
+          "path": "source/core/services/vap_svc_public.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/rdk-wifi-hal/blob/626b49870bc94512763475d195d730821c641918/src/wifi_hal.c",
+          "path": "src/wifi_hal.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/webconfig/blob/61bd6438550ccfcc649a677f08e201672f27b4d2/db/service.go",
+          "path": "db/service.go"
+        },
+        {
+          "url": "https://github.com/rdkcentral/rdk-wifi-hal/blob/626b49870bc94512763475d195d730821c641918/platform/broadcom/platform.c",
+          "path": "platform/broadcom/platform.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/OneWifi/blob/ba6172ccf2307e436d975d2339b938c99182c72d/source/dml/dml_webconfig/dml_onewifi_api.c",
+          "path": "source/dml/dml_webconfig/dml_onewifi_api.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/vlan-manager/blob/b5909a1838c5de13c86dee07fd9178a21a672fbf/cov_docker_script/configure_options.conf",
+          "path": "cov_docker_script/configure_options.conf"
+        },
+        {
+          "url": "https://github.com/rdkcentral/utopia/blob/f49474f8957f7aa3107a2ffc6408560afbf153cc/source/scripts/init/service.d/logrotate.sh",
+          "path": "source/scripts/init/service.d/logrotate.sh"
+        },
+        {
+          "url": "https://github.com/rdkcentral/test-and-diagnostic/blob/667d03b8cfec044c9274e6410795fe8d19903011/scripts/oemhooks.sh",
+          "path": "scripts/oemhooks.sh"
+        },
+        {
+          "url": "https://github.com/rdkcentral/wan-manager/blob/a6cffd1f51bdd11b3967e616e6591bf2550be92f/source/WanManager/wanmgr_interface_sm.c",
+          "path": "source/WanManager/wanmgr_interface_sm.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/open-virtual-switch-agent/blob/a4eb133e7642569e5d6a9b82fde1415d3e912714/source/include/OvsDataTypes.h",
+          "path": "source/include/OvsDataTypes.h"
+        },
+        {
+          "url": "https://github.com/rdkcentral/utopia/blob/f49474f8957f7aa3107a2ffc6408560afbf153cc/source/igd/src/inc/igd_platform_dependent_inf.h",
+          "path": "source/igd/src/inc/igd_platform_dependent_inf.h"
+        },
+        {
+          "url": "https://github.com/rdkcentral/ethernet-agent/blob/4409153bccdd31d9a7e7b09a135d80b9c7196bab/source/TR-181/board_sbapi/eth_hal_interface.c",
+          "path": "source/TR-181/board_sbapi/eth_hal_interface.c"
+        },
+        {
+          "url": "https://github.com/rdkcentral/utopia/blob/f49474f8957f7aa3107a2ffc6408560afbf153cc/source/scripts/init/c_registration/02_multinet.c",
+          "path": "source/scripts/init/c_registration/02_multinet.c"
+        }
+      ],
+      "conclusion": "No release-matched SR213A board parameters or device tree established by these results."
+    },
+    {
+      "query": "SR213A in rdkcentral",
+      "returned": 0,
+      "primary_results": [],
+      "conclusion": "No release-matched SR213A board parameters or device tree established by these results."
+    },
+    {
+      "query": "SR213 boardparms",
+      "returned": 0,
+      "primary_results": [],
+      "conclusion": "No release-matched SR213A board parameters or device tree established by these results."
+    },
+    {
+      "query": "SR213 dts",
+      "returned": 8,
+      "primary_results": [],
+      "conclusion": "No release-matched SR213A board parameters or device tree established by these results."
+    },
+    {
+      "query": "SR213 in rdkcentral/meta-rdk-bsp-arm",
+      "returned": 2,
+      "primary_results": [
+        {
+          "url": "https://github.com/rdkcentral/meta-rdk-bsp-arm/blob/0bd0b93789f035b04444321253f73d4b7020f959/meta-rdk-broadband/recipes-ccsp/util/utopia/0012-multinet-add-handling-for-genericarm-platform.patch",
+          "path": "meta-rdk-broadband/recipes-ccsp/util/utopia/0012-multinet-add-handling-for-genericarm-platform.patch"
+        },
+        {
+          "url": "https://github.com/rdkcentral/meta-rdk-bsp-arm/blob/0bd0b93789f035b04444321253f73d4b7020f959/meta-rdk-broadband/recipes-ccsp/util/utopia/0005-scripts-lan_handler-extend-OSS-reference-treatment-t.patch",
+          "path": "meta-rdk-broadband/recipes-ccsp/util/utopia/0005-scripts-lan_handler-extend-OSS-reference-treatment-t.patch"
+        }
+      ],
+      "conclusion": "No release-matched SR213A board parameters or device tree established by these results."
+    },
+    {
+      "query": "SR213 dtsi",
+      "returned": 8,
+      "primary_results": [],
+      "conclusion": "No release-matched SR213A board parameters or device tree established by these results."
+    },
+    {
+      "query": "XBOOT in rdkcentral",
+      "returned": 2,
+      "primary_results": [
+        {
+          "url": "https://github.com/rdkcentral/vlan-manager/blob/b5909a1838c5de13c86dee07fd9178a21a672fbf/cov_docker_script/configure_options.conf",
+          "path": "cov_docker_script/configure_options.conf"
+        },
+        {
+          "url": "https://github.com/rdkcentral/cellular-manager/blob/7e089faaebd538936832e8b1d61523e3c3de97a3/cov_docker_script/configure_options.conf",
+          "path": "cov_docker_script/configure_options.conf"
+        }
+      ],
+      "conclusion": "No release-matched SR213A board parameters or device tree established by these results."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-28",
+  "scope_note": "Indexed queries are bounded. Shared/generic drivers need not contain the exact chip string. Zero results are not proof of global absence.",
+  "queries": [
+    {
+      "name": "linux-63158-search",
+      "url": "https://api.github.com/search/code?q=bcm63158+repo%3Atorvalds%2Flinux&per_page=100",
+      "total_count": 5,
+      "incomplete_results": false,
+      "items": [
+        {
+          "path": "arch/arm64/boot/dts/broadcom/bcmbca/bcm63158.dtsi",
+          "url": "https://github.com/torvalds/linux/blob/7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046/arch/arm64/boot/dts/broadcom/bcmbca/bcm63158.dtsi",
+          "sha": "a441388c0cd251d7dd5381f7b559633a89693232"
+        },
+        {
+          "path": "sound/soc/bcm/Kconfig",
+          "url": "https://github.com/torvalds/linux/blob/7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046/sound/soc/bcm/Kconfig",
+          "sha": "de4e8a0daf1ceb19a8959390e2044949df8e944a"
+        },
+        {
+          "path": "arch/arm64/boot/dts/broadcom/bcmbca/bcm963158.dts",
+          "url": "https://github.com/torvalds/linux/blob/7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046/arch/arm64/boot/dts/broadcom/bcmbca/bcm963158.dts",
+          "sha": "17dc594fe83f213128ddb33ea0ec3caa3fe31c04"
+        },
+        {
+          "path": "Documentation/devicetree/bindings/arm/bcm/brcm,bcmbca.yaml",
+          "url": "https://github.com/torvalds/linux/blob/7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046/Documentation/devicetree/bindings/arm/bcm/brcm,bcmbca.yaml",
+          "sha": "354bb1420cdd74bc7dd5cc974da4f103b161611e"
+        },
+        {
+          "path": "Documentation/devicetree/bindings/spi/brcm,bcm63xx-hsspi.yaml",
+          "url": "https://github.com/torvalds/linux/blob/7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046/Documentation/devicetree/bindings/spi/brcm,bcm63xx-hsspi.yaml",
+          "sha": "6554978583f89b6c82197fa711d8a50efc00e0ff"
+        }
+      ]
+    },
+    {
+      "name": "uboot-63158-search",
+      "url": "https://api.github.com/search/code?q=BCM63158+repo%3Au-boot%2Fu-boot&per_page=100",
+      "total_count": 13,
+      "incomplete_results": false,
+      "items": [
+        {
+          "path": "arch/arm/mach-bcmbca/bcm63158/Kconfig",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/arch/arm/mach-bcmbca/bcm63158/Kconfig",
+          "sha": "6db7b36aa327420aaa61ea4c422ed1e4df88c262"
+        },
+        {
+          "path": "dts/upstream/src/arm64/broadcom/bcmbca/bcm63158.dtsi",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/dts/upstream/src/arm64/broadcom/bcmbca/bcm63158.dtsi",
+          "sha": "a441388c0cd251d7dd5381f7b559633a89693232"
+        },
+        {
+          "path": "configs/bcm963158_defconfig",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/configs/bcm963158_defconfig",
+          "sha": "df78621c1e74c94258c9408ad3bb668d098352aa"
+        },
+        {
+          "path": "arch/arm/mach-bcmbca/Kconfig",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/arch/arm/mach-bcmbca/Kconfig",
+          "sha": "62b371612b6a54b3929319594b9d14e9db81e79e"
+        },
+        {
+          "path": "arch/arm/mach-bcmbca/Makefile",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/arch/arm/mach-bcmbca/Makefile",
+          "sha": "7de9450e1924ea4d104465e0b12ccca896a4ee7e"
+        },
+        {
+          "path": "drivers/led/Kconfig",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/drivers/led/Kconfig",
+          "sha": "04ebc24e8cfb2ab04c552b9f5678904182ee1ce5"
+        },
+        {
+          "path": "dts/upstream/src/arm64/broadcom/bcmbca/bcm963158.dts",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/dts/upstream/src/arm64/broadcom/bcmbca/bcm963158.dts",
+          "sha": "17dc594fe83f213128ddb33ea0ec3caa3fe31c04"
+        },
+        {
+          "path": "drivers/gpio/Kconfig",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/drivers/gpio/Kconfig",
+          "sha": "7f12e39dad82e11fcae259a77f662c493ad67821"
+        },
+        {
+          "path": "drivers/watchdog/Kconfig",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/drivers/watchdog/Kconfig",
+          "sha": "225e23ce24750309ebd2a1e4ee50a0f668524b19"
+        },
+        {
+          "path": "arch/arm/dts/Makefile",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/arch/arm/dts/Makefile",
+          "sha": "22f10c8ecc52533dacb6c4792f92a087461769fd"
+        },
+        {
+          "path": "dts/upstream/Bindings/arm/bcm/brcm,bcmbca.yaml",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/dts/upstream/Bindings/arm/bcm/brcm,bcmbca.yaml",
+          "sha": "354bb1420cdd74bc7dd5cc974da4f103b161611e"
+        },
+        {
+          "path": "dts/upstream/Bindings/spi/brcm,bcm63xx-hsspi.yaml",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/dts/upstream/Bindings/spi/brcm,bcm63xx-hsspi.yaml",
+          "sha": "6554978583f89b6c82197fa711d8a50efc00e0ff"
+        },
+        {
+          "path": "doc/device-tree-bindings/spi/brcm,bcm63xx-hsspi.yaml",
+          "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/doc/device-tree-bindings/spi/brcm,bcm63xx-hsspi.yaml",
+          "sha": "6554978583f89b6c82197fa711d8a50efc00e0ff"
+        }
+      ]
+    },
+    {
+      "name": "bcm43684-upstream",
+      "url": "https://api.github.com/search/code?q=43684+repo%3Atorvalds%2Flinux+path%3Adrivers%2Fnet%2Fwireless%2Fbroadcom&per_page=30",
+      "total_count": 0,
+      "incomplete_results": false,
+      "items": []
+    },
+    {
+      "name": "bcm43684-owrt",
+      "url": "https://api.github.com/search/code?q=43684+repo%3Aopenwrt%2Fopenwrt&per_page=30",
+      "total_count": 0,
+      "incomplete_results": false,
+      "items": []
+    },
+    {
+      "name": "rdk63158",
+      "url": "https://api.github.com/search/code?q=BCM63158+org%3Ardkcentral&per_page=100",
+      "total_count": 0,
+      "incomplete_results": false,
+      "items": []
+    }
+  ]
+}

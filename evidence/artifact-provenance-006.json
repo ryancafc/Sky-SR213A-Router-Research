@@ -1,0 +1,292 @@
+{
+  "date": "2026-11-28",
+  "scope": "Downloaded public documents/source/illustration and reused upstream reference inputs; no target installation image acquired. Hashes identify saved bytes, not target release correspondence or redistribution rights.",
+  "artifacts": [
+    {
+      "kind": "public-regulatory-document",
+      "name": "sky-it-sr213.pdf",
+      "url": "https://assets.contentstack.io/v3/assets/blt6cd554d763453d19/blt511e3c52b2ade400/68c958cbe635bb6a7133a85e/Dichiarazione_di_Conformit\u00e0_-_Sky_Wifi_Hub_(modello_SR213-02-IT-wht).pdf",
+      "retrieved_utc": "2026-11-28T13:10:34.470183+00:00",
+      "status": 200,
+      "size_bytes": 5458485,
+      "sha256": "67f868f583e600878546e44d1d81180de771e8e5e05202fc76f2d9c2ae768194",
+      "payload_published": false
+    },
+    {
+      "kind": "public-regulatory-document",
+      "name": "sky-it-sr213a.pdf",
+      "url": "https://assets.contentstack.io/v3/assets/blt6cd554d763453d19/blt316b200cfb02f584/68c2bd0df6520e8d3e24fb14/Dichiarazione_di_Conformit\u00e0_-_Sky_Wifi_Hub_(modello_SR213A-02-IT-wht).pdf",
+      "retrieved_utc": "2026-11-28T13:10:35.776035+00:00",
+      "status": 200,
+      "size_bytes": 5253466,
+      "sha256": "a67587bdaded39d33243af341ab86c42c828a9de19f708a902212a5d05be34c4",
+      "payload_published": false
+    },
+    {
+      "kind": "public-regulatory-document",
+      "name": "wfa121352-sr213.pdf",
+      "url": "https://api.cert.wi-fi.org/api/certificate/download/public?variantId=116497",
+      "retrieved_utc": "2026-11-28T13:10:38.301420+00:00",
+      "status": 200,
+      "size_bytes": 79938,
+      "sha256": "56e00ed866089d1f460311fd0fa9f0efe54d264d4433dd2123a29052dde32a87",
+      "payload_published": false
+    },
+    {
+      "kind": "public-regulatory-document",
+      "name": "sky-uk-sr213-2023.pdf",
+      "url": "https://static.skyassets.com/contentstack/assets/blt7f2b03fd02c7fe60/blt5d25ed9f6021d700/6762f151af051b315313fcd4/download?disposition=inline",
+      "retrieved_utc": "2026-11-28T13:11:01.320330+00:00",
+      "status": 200,
+      "size_bytes": 116494,
+      "sha256": "b791908f6a3a59c994600801b9b32b29d2aef7b1551f35911efd2acb2f1acafc",
+      "payload_published": false
+    },
+    {
+      "kind": "public-regulatory-document",
+      "name": "sky-uk-sr213-declaration.pdf",
+      "url": "https://static.skyassets.com/contentstack/assets/blt7f2b03fd02c7fe60/blt360913d1265aa2d1/68cbbf03c8e56f8829f99540/download?disposition=inline",
+      "retrieved_utc": "2026-11-28T13:11:39.176126+00:00",
+      "status": 200,
+      "size_bytes": 364005,
+      "sha256": "078f05aa3738395f2c4352baadf443d68b3861212f69158c249abc799740c1a0",
+      "payload_published": false
+    },
+    {
+      "kind": "public-regulatory-document",
+      "name": "sky-uk-sr213a-declaration.pdf",
+      "url": "https://static.skyassets.com/contentstack/assets/blt7f2b03fd02c7fe60/blta539abba5bba5d3d/68cbbf03d76e444a9db70487/download?disposition=inline",
+      "retrieved_utc": "2026-11-28T13:11:39.679261+00:00",
+      "status": 200,
+      "size_bytes": 343278,
+      "sha256": "e88e160a0d1bd93738af9eb0e2b1e25a00019ec4118c5c3c64fa476ceea6025d",
+      "payload_published": false
+    },
+    {
+      "kind": "public-regulatory-document",
+      "name": "sky-eu-sr213-declaration.pdf",
+      "url": "https://static.skyassets.com/contentstack/assets/blt7f2b03fd02c7fe60/blt43c9fca6d09d3a6d/68cbbf11d8b5b39edd6d4122/download?disposition=inline",
+      "retrieved_utc": "2026-11-28T13:11:40.706692+00:00",
+      "status": 200,
+      "size_bytes": 373765,
+      "sha256": "e6e5718182771e6fd69fc9e52eef4b669cf2ac887ac1b4a2ddf2cf14b7b19ff6",
+      "payload_published": false
+    },
+    {
+      "kind": "public-regulatory-document",
+      "name": "sky-eu-sr213a-declaration.pdf",
+      "url": "https://static.skyassets.com/contentstack/assets/blt7f2b03fd02c7fe60/blt7d94364a226ce9c2/68cbbf11769cd5c2841c7280/download?disposition=inline",
+      "retrieved_utc": "2026-11-28T13:11:41.647828+00:00",
+      "status": 200,
+      "size_bytes": 388966,
+      "sha256": "f67a5415d9529868898fb43f7df1b0abf0dd615fe4753ebbab58bdbc7b21976b",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "sky-updates.html",
+      "url": "https://www.sky.com/help/articles/automatic-software-updates-for-sky-routers",
+      "retrieved_utc": "2026-11-28T13:10:24.619747+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "size_bytes": 103468,
+      "sha256": "7b9510a051c7f3d2547115e55f685a7b0826d52a66da81c7f6f65990431666f0",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "sky-oss-index.html",
+      "url": "https://www.sky.com/opensourcesoftware",
+      "retrieved_utc": "2026-11-28T13:10:25.203472+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "size_bytes": 5555,
+      "sha256": "ae866069f0f185d2faaf5a6bbf65cf67c0b92fa3b958dc6f5196633af969d4b0",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "sky-hub-source.html",
+      "url": "https://www.sky.com/opensourcesoftware/SkyHub/",
+      "retrieved_utc": "2026-11-28T13:10:25.530098+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "size_bytes": 4736,
+      "sha256": "6b0115a32feac49587a65438bbb005e1874ba24adfdbe9501a36f8ddeb7f3609",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "sky-broadband-downloads.html",
+      "url": "https://www.sky.com/opensourcesoftware/SkyQ/SkyBroadbandHub/downloads.html",
+      "retrieved_utc": "2026-11-28T13:10:25.717272+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "size_bytes": 2811,
+      "sha256": "2643d28c287139810b80d1b6fc6913578388c9ea2e5489685abfd83f69b74c51",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "xconf-download.sh",
+      "url": "https://raw.githubusercontent.com/rdkcentral/xconf-client/8772b057dbe544b8f19ce9e2d7ffe939fea110a8/scripts/xb6_firmwareDwnld.sh",
+      "retrieved_utc": "2026-11-28T13:11:24.793372+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "size_bytes": 82537,
+      "sha256": "c6311bd642b0b01a5bdb3078da298407a3de48a316e9b1013af7955da9b0bf8d",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "provisioning-deviceinfo.c",
+      "url": "https://raw.githubusercontent.com/rdkcentral/provisioning-and-management/843add46e847d8dc22b670115f5f3511d7bd0fef/source-arm/TR-181/board_sbapi/cosa_deviceinfo_apis.c",
+      "retrieved_utc": "2026-11-28T13:11:24.977636+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "size_bytes": 196677,
+      "sha256": "ab20ac3127f04f9c4fc6d3fd30cd04871a9a326161f83c70a05d9cac683ea661",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "rdk-firmware-upgrade.html",
+      "url": "https://developer.rdkcentral.com/documentation/documentation/device_management/xconf/firmware_upgrade/",
+      "retrieved_utc": "2026-11-28T13:11:25.205593+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "size_bytes": 187114,
+      "sha256": "72e27ffdbda6798e711009880a67d566848d582c0e4a7a77f5ec183dd18387bb",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "rdkb-device-management.html",
+      "url": "https://wiki.rdkcentral.com/spaces/RDK/pages/34046234/RDK-B%2BDevice%2BManagement",
+      "retrieved_utc": "2026-11-28T13:11:25.830376+00:00",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "size_bytes": 75926,
+      "sha256": "ec79027202fa38b6a609fb72cd9e126d499616160d68a990b3019c24ac978df1",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "sysint-documentation.html",
+      "url": "https://developer.rdkcentral.com/documentation/documentation/rdk_broadband_documentation/components/sysint-broadband/",
+      "retrieved_utc": "2026-11-28T13:11:26.512385+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "size_bytes": 192141,
+      "sha256": "71aafefd0140c5bd8eea25919be4c67774d01dd744e205ea1c8894d62e787bfe",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "sky-hub-downloads.html",
+      "url": "https://www.sky.com/opensourcesoftware/SkyHub/downloads.html",
+      "retrieved_utc": "2026-11-28T13:11:27.183030+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "size_bytes": 3001,
+      "sha256": "b58d6d8dcd8c915aeef4d921cf2ee1d56a52f8dcabd8a14c1c4e01969facf321",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "sky-q-downloads.html",
+      "url": "https://www.sky.com/opensourcesoftware/SkyQ/SkyQHub/downloads.html",
+      "retrieved_utc": "2026-11-28T13:11:27.404751+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "size_bytes": 3008,
+      "sha256": "a6ef0af10c1ff111e6f09ee69b55b3013c911d1d3fb4a5a2a73bb5899e6ebfe3",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "sky-router-downloads.html",
+      "url": "https://www.sky.com/opensourcesoftware/Router/downloads.html",
+      "retrieved_utc": "2026-11-28T13:11:27.704292+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "size_bytes": 2634,
+      "sha256": "a76e0da255d6ef0589ed83353dd9fc738b2cb02596b3463f2dfab9cf62157c02",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "sky-booster-downloads.html",
+      "url": "https://www.sky.com/opensourcesoftware/SkyConnectivity/downloads.html",
+      "retrieved_utc": "2026-11-28T13:11:28.042065+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "size_bytes": 2543,
+      "sha256": "79d7c697a4951551cbb5f460d7c7a4c3bea9e4d87bb4fe7daba14360bfe37377",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "sky-max-version-popup",
+      "url": "https://static.skyassets.com/contentstack/assets/blt7f2b03fd02c7fe60/bltb9efc9f44883d553/646caedabbf461fec92f3c31/download",
+      "retrieved_utc": "2026-11-28T13:12:09.705884+00:00",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "size_bytes": 3018,
+      "sha256": "65b3f4d3446d612f16ab757d94429bad514cbbbb0a2054d26f1ac6f8a19df14a",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "xconf-http.c",
+      "url": "https://raw.githubusercontent.com/rdkcentral/xconf-client/8772b057dbe544b8f19ce9e2d7ffe939fea110a8/source/cm_http_dl.c",
+      "retrieved_utc": "2026-11-28T13:12:09.764068+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "size_bytes": 28448,
+      "sha256": "b90c8ce275ed7f10b3ba76b97e05cea8a7f163e07d63269323fd2884e21128b5",
+      "payload_published": false
+    },
+    {
+      "kind": "public-page-source-or-illustration",
+      "name": "xconf-makefile.am",
+      "url": "https://raw.githubusercontent.com/rdkcentral/xconf-client/8772b057dbe544b8f19ce9e2d7ffe939fea110a8/source/Makefile.am",
+      "retrieved_utc": "2026-11-28T13:12:09.972448+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "size_bytes": 1071,
+      "sha256": "def63ea2284c06fac4f3e990105d457f73ccf07e7eeb5c1c1a55c011837607bc",
+      "payload_published": false
+    },
+    {
+      "name": "bcm963158_defconfig",
+      "url": "https://github.com/u-boot/u-boot/blob/40bafcab3bea0511eb3925da2f0fdc1df9758e3d/configs/bcm963158_defconfig",
+      "sha256": "40800cf5c769d8dc24b30325f30faa1c321cec5582f91101c6266e88d700d25d",
+      "size_bytes": 748,
+      "retrieved": "2026-11-28",
+      "scope": "Upstream reference only; no SR213A production release match established",
+      "kind": "upstream-reference",
+      "payload_published": false
+    },
+    {
+      "name": "linux-bcm63158.dtsi",
+      "url": "https://github.com/torvalds/linux/blob/7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046/arch/arm64/boot/dts/broadcom/bcmbca/bcm63158.dtsi",
+      "sha256": "1ce8d8d4fd7e2f69f966dcf1f14def95d0c719c665298af2e99a150ee8d67a58",
+      "size_bytes": 6755,
+      "retrieved": "2026-11-28",
+      "scope": "Upstream reference only; no SR213A production release match established",
+      "kind": "upstream-reference",
+      "payload_published": false
+    },
+    {
+      "name": "linux-bcm963158-reference.dts",
+      "url": "https://github.com/torvalds/linux/blob/7cd8495c0f16275c4f9abe1cef09a7b5fcd6d046/arch/arm64/boot/dts/broadcom/bcmbca/bcm963158.dts",
+      "sha256": "5536f0072696865e13c0e5439517e055408fcb41780a98a7d077f238eaafb2ea",
+      "size_bytes": 593,
+      "retrieved": "2026-11-28",
+      "scope": "Upstream reference only; no SR213A production release match established",
+      "kind": "upstream-reference",
+      "payload_published": false
+    }
+  ]
+}
